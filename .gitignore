@@ -1,0 +1,24 @@
+# Environment
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ipynb_checkpoints/
+
+# Data / models
+data/raw/*
+!data/raw/.gitkeep
+models/*.joblib
+# The trained v3 model is committed (SHA-256 verified at load)
+!models/tahanklik_v3.joblib
+models/*.pkl
+
+# Logs (submitted URLs must never be persisted)
+*.log
+
+# IDE / OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db

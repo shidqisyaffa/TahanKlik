@@ -1,0 +1,161 @@
+{
+  "seed": 42,
+  "config_version": "hybrid-v3-selected",
+  "model_version": "logreg_ngram_tld-v3",
+  "a5_v3_test_model_only": {
+    "legit": {
+      "n": 4000,
+      "Low": 3090,
+      "Medium": 729,
+      "High": 181,
+      "Unknown": 0,
+      "Low_pct": 77.25,
+      "Medium_pct": 18.22,
+      "High_pct": 4.52,
+      "M_or_H_pct": 22.75
+    },
+    "phishing": {
+      "n": 4000,
+      "Low": 568,
+      "Medium": 839,
+      "High": 2593,
+      "Unknown": 0,
+      "Low_pct": 14.2,
+      "Medium_pct": 20.97,
+      "High_pct": 64.83,
+      "M_or_H_pct": 85.8
+    }
+  },
+  "crux_id_top10k_all_clean_host_lure": {
+    "n_clean_hosts": 7695,
+    "hits": 4,
+    "hit_pct": 0.052,
+    "within_0_3_pct_limit": true,
+    "examples": [
+      "hxxps://asupan-viral-videy[.]blogspot[.]com/",
+      "hxxps://promo-viral[.]alvin-kitchen[.]com/",
+      "hxxps://zona-media-viral[.]blogspot[.]com/",
+      "hxxps://viral[.]waptrick[.]men/"
+    ]
+  },
+  "sample_1_crux_id_top10k_homepages_unseen": {
+    "n_ip_hosts": 0,
+    "model_only": {
+      "n": 2000,
+      "Low": 1222,
+      "Medium": 567,
+      "High": 211,
+      "Unknown": 0,
+      "Low_pct": 61.1,
+      "Medium_pct": 28.35,
+      "High_pct": 10.55,
+      "M_or_H_pct": 38.9
+    },
+    "hybrid_after_rules": {
+      "n": 2000,
+      "Low": 1256,
+      "Medium": 569,
+      "High": 175,
+      "Unknown": 0,
+      "Low_pct": 62.8,
+      "Medium_pct": 28.45,
+      "High_pct": 8.75,
+      "M_or_H_pct": 37.2
+    },
+    "rule_hits_top15": {
+      "brand_in_domain": 2,
+      "deep_subdomains": 1,
+      "idn_host": 1
+    },
+    "host_lure_no_brand_hits": 0,
+    "host_lure_no_brand_pct": 0.0,
+    "host_lure_examples": []
+  },
+  "sample_2_popular_id_path_urls_unseen": {
+    "n_ip_hosts": 0,
+    "model_only": {
+      "n": 1000,
+      "Low": 815,
+      "Medium": 136,
+      "High": 49,
+      "Unknown": 0,
+      "Low_pct": 81.5,
+      "Medium_pct": 13.6,
+      "High_pct": 4.9,
+      "M_or_H_pct": 18.5
+    },
+    "hybrid_after_rules": {
+      "n": 1000,
+      "Low": 834,
+      "Medium": 149,
+      "High": 17,
+      "Unknown": 0,
+      "Low_pct": 83.4,
+      "Medium_pct": 14.9,
+      "High_pct": 1.7,
+      "M_or_H_pct": 16.6
+    },
+    "rule_hits_top15": {
+      "long_or_encoded": 204,
+      "brand_in_path": 24,
+      "url_in_query": 19,
+      "keywords": 8,
+      "shortener": 3,
+      "brand_in_subdomain": 3,
+      "brand_in_domain": 3
+    },
+    "host_lure_no_brand_hits": 0,
+    "host_lure_no_brand_pct": 0.0,
+    "host_lure_examples": []
+  },
+  "sample_3_all_phishing_unseen": {
+    "n_ip_hosts": 113,
+    "model_only": {
+      "n": 1887,
+      "Low": 175,
+      "Medium": 300,
+      "High": 1412,
+      "Unknown": 0,
+      "Low_pct": 9.27,
+      "Medium_pct": 15.9,
+      "High_pct": 74.83,
+      "M_or_H_pct": 90.73
+    },
+    "hybrid_after_rules": {
+      "n": 2000,
+      "Low": 164,
+      "Medium": 300,
+      "High": 1536,
+      "Unknown": 0,
+      "Low_pct": 8.2,
+      "Medium_pct": 15.0,
+      "High_pct": 76.8,
+      "M_or_H_pct": 91.8
+    },
+    "rule_hits_top15": {
+      "no_https": 1513,
+      "long_or_encoded": 413,
+      "keywords": 140,
+      "brand_in_path": 134,
+      "ip_host": 113,
+      "brand_in_subdomain": 98,
+      "deep_subdomains": 94,
+      "brand_in_domain": 46,
+      "official_domain_in_subdomain": 23,
+      "brand_typo_host": 16,
+      "brand_lure_host": 10,
+      "url_in_query": 7,
+      "brand_spoof_host": 6,
+      "risky_extension": 4,
+      "host_lure_no_brand": 4
+    },
+    "host_lure_no_brand_hits": 4,
+    "host_lure_no_brand_pct": 0.2,
+    "host_lure_examples": [
+      "hxxp://garena-freefire-com-cl[.]blogspot[.]com[.]cy",
+      "hxxp://live-viral-video39[.]private-x[.]my[.]id",
+      "hxxp://saldo-danaa-gratis-untukmu[.]gklf[.]my[.]id/main.php",
+      "hxxp://grup-whatsapp-bokep-terbaru[.]ho9v[.]ml"
+    ]
+  }
+}

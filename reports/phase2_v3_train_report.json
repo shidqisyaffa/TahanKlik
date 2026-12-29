@@ -1,0 +1,1349 @@
+{
+  "n_train": 32000,
+  "n_jobs": 14,
+  "models_comparison": {
+    "rf_host_tld": {
+      "kind": "rf_host",
+      "uses_tld": true,
+      "cv_pr_auc_mean": 0.7949,
+      "cv_pr_auc_std": 0.004,
+      "cv_roc_auc_mean": 0.7751,
+      "cv_roc_auc_std": 0.0048,
+      "thresholds_oof": {
+        "low": 0.46368,
+        "high": 0.69065
+      },
+      "oof_distribution": {
+        "legit": {
+          "n": 16000,
+          "Low": 11200,
+          "Medium": 4000,
+          "High": 800,
+          "Low_pct": 70.0,
+          "Medium_pct": 25.0,
+          "High_pct": 5.0
+        },
+        "phishing": {
+          "n": 16000,
+          "Low": 4900,
+          "Medium": 5280,
+          "High": 5820,
+          "Low_pct": 30.63,
+          "Medium_pct": 33.0,
+          "High_pct": 36.38
+        },
+        "phishing_m_or_h_pct": 69.38,
+        "phishing_high_pct": 36.38
+      },
+      "file_mb": 8.0,
+      "ms_per_url_single": 33.585,
+      "cv_seconds": 6.6,
+      "fit_seconds": 1.6
+    },
+    "rf_host_notld": {
+      "kind": "rf_host",
+      "uses_tld": false,
+      "cv_pr_auc_mean": 0.7454,
+      "cv_pr_auc_std": 0.0023,
+      "cv_roc_auc_mean": 0.7212,
+      "cv_roc_auc_std": 0.0031,
+      "thresholds_oof": {
+        "low": 0.48377,
+        "high": 0.73242
+      },
+      "oof_distribution": {
+        "legit": {
+          "n": 16000,
+          "Low": 11200,
+          "Medium": 4000,
+          "High": 800,
+          "Low_pct": 70.0,
+          "Medium_pct": 25.0,
+          "High_pct": 5.0
+        },
+        "phishing": {
+          "n": 16000,
+          "Low": 6096,
+          "Medium": 5258,
+          "High": 4646,
+          "Low_pct": 38.1,
+          "Medium_pct": 32.86,
+          "High_pct": 29.04
+        },
+        "phishing_m_or_h_pct": 61.9,
+        "phishing_high_pct": 29.04
+      },
+      "file_mb": 14.54,
+      "ms_per_url_single": 33.137,
+      "cv_seconds": 3.4,
+      "fit_seconds": 0.6
+    },
+    "rf_full_tld": {
+      "kind": "rf_full",
+      "uses_tld": true,
+      "cv_pr_auc_mean": 0.8746,
+      "cv_pr_auc_std": 0.0035,
+      "cv_roc_auc_mean": 0.8674,
+      "cv_roc_auc_std": 0.0034,
+      "thresholds_oof": {
+        "low": 0.43557,
+        "high": 0.67306
+      },
+      "oof_distribution": {
+        "legit": {
+          "n": 16000,
+          "Low": 11200,
+          "Medium": 4000,
+          "High": 800,
+          "Low_pct": 70.0,
+          "Medium_pct": 25.0,
+          "High_pct": 5.0
+        },
+        "phishing": {
+          "n": 16000,
+          "Low": 2646,
+          "Medium": 5012,
+          "High": 8342,
+          "Low_pct": 16.54,
+          "Medium_pct": 31.32,
+          "High_pct": 52.14
+        },
+        "phishing_m_or_h_pct": 83.46,
+        "phishing_high_pct": 52.14
+      },
+      "file_mb": 12.98,
+      "ms_per_url_single": 34.782,
+      "cv_seconds": 4.8,
+      "fit_seconds": 0.9
+    },
+    "rf_full_notld": {
+      "kind": "rf_full",
+      "uses_tld": false,
+      "cv_pr_auc_mean": 0.8541,
+      "cv_pr_auc_std": 0.0019,
+      "cv_roc_auc_mean": 0.8468,
+      "cv_roc_auc_std": 0.0023,
+      "thresholds_oof": {
+        "low": 0.44666,
+        "high": 0.71747
+      },
+      "oof_distribution": {
+        "legit": {
+          "n": 16000,
+          "Low": 11200,
+          "Medium": 4000,
+          "High": 800,
+          "Low_pct": 70.0,
+          "Medium_pct": 25.0,
+          "High_pct": 5.0
+        },
+        "phishing": {
+          "n": 16000,
+          "Low": 3169,
+          "Medium": 5328,
+          "High": 7503,
+          "Low_pct": 19.81,
+          "Medium_pct": 33.3,
+          "High_pct": 46.89
+        },
+        "phishing_m_or_h_pct": 80.19,
+        "phishing_high_pct": 46.89
+      },
+      "file_mb": 17.71,
+      "ms_per_url_single": 33.453,
+      "cv_seconds": 4.5,
+      "fit_seconds": 0.8
+    },
+    "logreg_ngram_tld": {
+      "kind": "ngram",
+      "uses_tld": true,
+      "cv_pr_auc_mean": 0.9222,
+      "cv_pr_auc_std": 0.0016,
+      "cv_roc_auc_mean": 0.9154,
+      "cv_roc_auc_std": 0.0018,
+      "thresholds_oof": {
+        "low": 0.35316,
+        "high": 0.66483
+      },
+      "oof_distribution": {
+        "legit": {
+          "n": 16000,
+          "Low": 11200,
+          "Medium": 4000,
+          "High": 800,
+          "Low_pct": 70.0,
+          "Medium_pct": 25.0,
+          "High_pct": 5.0
+        },
+        "phishing": {
+          "n": 16000,
+          "Low": 1524,
+          "Medium": 4079,
+          "High": 10397,
+          "Low_pct": 9.53,
+          "Medium_pct": 25.49,
+          "High_pct": 64.98
+        },
+        "phishing_m_or_h_pct": 90.47,
+        "phishing_high_pct": 64.98
+      },
+      "file_mb": 0.97,
+      "ms_per_url_single": 3.47,
+      "cv_seconds": 27.0,
+      "fit_seconds": 5.9
+    },
+    "logreg_ngram_notld": {
+      "kind": "ngram",
+      "uses_tld": false,
+      "cv_pr_auc_mean": 0.9196,
+      "cv_pr_auc_std": 0.002,
+      "cv_roc_auc_mean": 0.9127,
+      "cv_roc_auc_std": 0.0021,
+      "thresholds_oof": {
+        "low": 0.36432,
+        "high": 0.6603
+      },
+      "oof_distribution": {
+        "legit": {
+          "n": 16000,
+          "Low": 11200,
+          "Medium": 4000,
+          "High": 800,
+          "Low_pct": 70.0,
+          "Medium_pct": 25.0,
+          "High_pct": 5.0
+        },
+        "phishing": {
+          "n": 16000,
+          "Low": 1597,
+          "Medium": 4088,
+          "High": 10315,
+          "Low_pct": 9.98,
+          "Medium_pct": 25.55,
+          "High_pct": 64.47
+        },
+        "phishing_m_or_h_pct": 90.02,
+        "phishing_high_pct": 64.47
+      },
+      "file_mb": 0.96,
+      "ms_per_url_single": 1.805,
+      "cv_seconds": 20.9,
+      "fit_seconds": 4.6
+    }
+  },
+  "winner": "logreg_ngram_tld",
+  "winner_sha256": "bd5db644b5914b2e25ba03b8201bddf1ff85bb3a8c98f09c179a1980255cab83",
+  "config_sha256": "b83c6e80ba87c83f776083321e494a792f07b19a9e222c2a090949a77d573212",
+  "threshold_variants": {
+    "a_global": {
+      "low": 0.35316,
+      "high": 0.66483
+    },
+    "b_per_group": {
+      "group_d_homepage": {
+        "low": 0.45565,
+        "high": 0.70611
+      },
+      "group_d_path": {
+        "low": 0.19168,
+        "high": 0.59546
+      },
+      "group_c": {
+        "low": 0.40614,
+        "high": 0.68081
+      }
+    }
+  },
+  "winner_oof_eval": {
+    "a_global": {
+      "overall": {
+        "legit": {
+          "n": 16000,
+          "Low": 11200,
+          "Medium": 4000,
+          "High": 800,
+          "Low_pct": 70.0,
+          "Medium_pct": 25.0,
+          "High_pct": 5.0
+        },
+        "phishing": {
+          "n": 16000,
+          "Low": 1524,
+          "Medium": 4079,
+          "High": 10397,
+          "Low_pct": 9.53,
+          "Medium_pct": 25.49,
+          "High_pct": 64.98
+        },
+        "phishing_m_or_h_pct": 90.47,
+        "phishing_high_pct": 64.98
+      },
+      "threshold_groups": {
+        "group_d_homepage": {
+          "legit": {
+            "n": 5015,
+            "Low": 2595,
+            "Medium": 2061,
+            "High": 359,
+            "Low_pct": 51.74,
+            "Medium_pct": 41.1,
+            "High_pct": 7.16
+          },
+          "phishing": {
+            "n": 5047,
+            "Low": 714,
+            "Medium": 1936,
+            "High": 2397,
+            "Low_pct": 14.15,
+            "Medium_pct": 38.36,
+            "High_pct": 47.49
+          },
+          "phishing_m_or_h_pct": 85.85,
+          "phishing_high_pct": 47.49
+        },
+        "group_d_path": {
+          "legit": {
+            "n": 7802,
+            "Low": 6653,
+            "Medium": 890,
+            "High": 259,
+            "Low_pct": 85.27,
+            "Medium_pct": 11.41,
+            "High_pct": 3.32
+          },
+          "phishing": {
+            "n": 7770,
+            "Low": 480,
+            "Medium": 1108,
+            "High": 6182,
+            "Low_pct": 6.18,
+            "Medium_pct": 14.26,
+            "High_pct": 79.56
+          },
+          "phishing_m_or_h_pct": 93.82,
+          "phishing_high_pct": 79.56
+        },
+        "group_c": {
+          "legit": {
+            "n": 3183,
+            "Low": 1952,
+            "Medium": 1049,
+            "High": 182,
+            "Low_pct": 61.33,
+            "Medium_pct": 32.96,
+            "High_pct": 5.72
+          },
+          "phishing": {
+            "n": 3183,
+            "Low": 330,
+            "Medium": 1035,
+            "High": 1818,
+            "Low_pct": 10.37,
+            "Medium_pct": 32.52,
+            "High_pct": 57.12
+          },
+          "phishing_m_or_h_pct": 89.64,
+          "phishing_high_pct": 57.12
+        }
+      },
+      "slices": {
+        "public_hosting_group_c": {
+          "legit": {
+            "n": 3183,
+            "Low": 1952,
+            "Medium": 1049,
+            "High": 182,
+            "Low_pct": 61.33,
+            "Medium_pct": 32.96,
+            "High_pct": 5.72
+          },
+          "phishing": {
+            "n": 3183,
+            "Low": 330,
+            "Medium": 1035,
+            "High": 1818,
+            "Low_pct": 10.37,
+            "Medium_pct": 32.52,
+            "High_pct": 57.12
+          },
+          "phishing_m_or_h_pct": 89.64,
+          "phishing_high_pct": 57.12
+        },
+        "group_c_with_path": {
+          "legit": {
+            "n": 206,
+            "Low": 152,
+            "Medium": 33,
+            "High": 21,
+            "Low_pct": 73.79,
+            "Medium_pct": 16.02,
+            "High_pct": 10.19
+          },
+          "phishing": {
+            "n": 203,
+            "Low": 12,
+            "Medium": 38,
+            "High": 153,
+            "Low_pct": 5.91,
+            "Medium_pct": 18.72,
+            "High_pct": 75.37
+          },
+          "phishing_m_or_h_pct": 94.09,
+          "phishing_high_pct": 75.37
+        },
+        "group_d_with_path": {
+          "legit": {
+            "n": 7632,
+            "Low": 6518,
+            "Medium": 859,
+            "High": 255,
+            "Low_pct": 85.4,
+            "Medium_pct": 11.26,
+            "High_pct": 3.34
+          },
+          "phishing": {
+            "n": 7594,
+            "Low": 468,
+            "Medium": 1072,
+            "High": 6054,
+            "Low_pct": 6.16,
+            "Medium_pct": 14.12,
+            "High_pct": 79.72
+          },
+          "phishing_m_or_h_pct": 93.84,
+          "phishing_high_pct": 79.72
+        },
+        "group_d_homepage": {
+          "legit": {
+            "n": 5015,
+            "Low": 2595,
+            "Medium": 2061,
+            "High": 359,
+            "Low_pct": 51.74,
+            "Medium_pct": 41.1,
+            "High_pct": 7.16
+          },
+          "phishing": {
+            "n": 5047,
+            "Low": 714,
+            "Medium": 1936,
+            "High": 2397,
+            "Low_pct": 14.15,
+            "Medium_pct": 38.36,
+            "High_pct": 47.49
+          },
+          "phishing_m_or_h_pct": 85.85,
+          "phishing_high_pct": 47.49
+        },
+        "id_tld_all": {
+          "legit": {
+            "n": 402,
+            "Low": 251,
+            "Medium": 131,
+            "High": 20,
+            "Low_pct": 62.44,
+            "Medium_pct": 32.59,
+            "High_pct": 4.98
+          },
+          "phishing": {
+            "n": 404,
+            "Low": 42,
+            "Medium": 127,
+            "High": 235,
+            "Low_pct": 10.4,
+            "Medium_pct": 31.44,
+            "High_pct": 58.17
+          },
+          "phishing_m_or_h_pct": 89.61,
+          "phishing_high_pct": 58.17
+        },
+        "id_tld_my_id": {
+          "legit": {
+            "n": 191,
+            "Low": 86,
+            "Medium": 93,
+            "High": 12,
+            "Low_pct": 45.03,
+            "Medium_pct": 48.69,
+            "High_pct": 6.28
+          },
+          "phishing": {
+            "n": 212,
+            "Low": 11,
+            "Medium": 91,
+            "High": 110,
+            "Low_pct": 5.19,
+            "Medium_pct": 42.92,
+            "High_pct": 51.89
+          },
+          "phishing_m_or_h_pct": 94.81,
+          "phishing_high_pct": 51.89
+        },
+        "id_tld_web_id": {
+          "legit": {
+            "n": 21,
+            "Low": 9,
+            "Medium": 10,
+            "High": 2,
+            "Low_pct": 42.86,
+            "Medium_pct": 47.62,
+            "High_pct": 9.52
+          },
+          "phishing": {
+            "n": 21,
+            "Low": 0,
+            "Medium": 15,
+            "High": 6,
+            "Low_pct": 0.0,
+            "Medium_pct": 71.43,
+            "High_pct": 28.57
+          },
+          "phishing_m_or_h_pct": 100.0,
+          "phishing_high_pct": 28.57
+        },
+        "id_tld_other": {
+          "legit": {
+            "n": 190,
+            "Low": 156,
+            "Medium": 28,
+            "High": 6,
+            "Low_pct": 82.11,
+            "Medium_pct": 14.74,
+            "High_pct": 3.16
+          },
+          "phishing": {
+            "n": 171,
+            "Low": 31,
+            "Medium": 21,
+            "High": 119,
+            "Low_pct": 18.13,
+            "Medium_pct": 12.28,
+            "High_pct": 69.59
+          },
+          "phishing_m_or_h_pct": 81.87,
+          "phishing_high_pct": 69.59
+        },
+        "login_pages": {
+          "legit": {
+            "n": 382,
+            "Low": 302,
+            "Medium": 56,
+            "High": 24,
+            "Low_pct": 79.06,
+            "Medium_pct": 14.66,
+            "High_pct": 6.28
+          },
+          "phishing": {
+            "n": 378,
+            "Low": 17,
+            "Medium": 50,
+            "High": 311,
+            "Low_pct": 4.5,
+            "Medium_pct": 13.23,
+            "High_pct": 82.28
+          },
+          "phishing_m_or_h_pct": 95.51,
+          "phishing_high_pct": 82.28
+        },
+        "subdomains": {
+          "legit": {
+            "n": 3109,
+            "Low": 2363,
+            "Medium": 607,
+            "High": 139,
+            "Low_pct": 76.01,
+            "Medium_pct": 19.52,
+            "High_pct": 4.47
+          },
+          "phishing": {
+            "n": 3072,
+            "Low": 251,
+            "Medium": 666,
+            "High": 2155,
+            "Low_pct": 8.17,
+            "Medium_pct": 21.68,
+            "High_pct": 70.15
+          },
+          "phishing_m_or_h_pct": 91.83,
+          "phishing_high_pct": 70.15
+        },
+        "homepages": {
+          "legit": {
+            "n": 7985,
+            "Low": 4389,
+            "Medium": 3077,
+            "High": 519,
+            "Low_pct": 54.97,
+            "Medium_pct": 38.53,
+            "High_pct": 6.5
+          },
+          "phishing": {
+            "n": 8020,
+            "Low": 1030,
+            "Medium": 2931,
+            "High": 4059,
+            "Low_pct": 12.84,
+            "Medium_pct": 36.55,
+            "High_pct": 50.61
+          },
+          "phishing_m_or_h_pct": 87.16,
+          "phishing_high_pct": 50.61
+        }
+      }
+    },
+    "b_per_group": {
+      "overall": {
+        "legit": {
+          "n": 16000,
+          "Low": 11199,
+          "Medium": 3999,
+          "High": 802,
+          "Low_pct": 69.99,
+          "Medium_pct": 24.99,
+          "High_pct": 5.01
+        },
+        "phishing": {
+          "n": 16000,
+          "Low": 1892,
+          "Medium": 3695,
+          "High": 10413,
+          "Low_pct": 11.82,
+          "Medium_pct": 23.09,
+          "High_pct": 65.08
+        },
+        "phishing_m_or_h_pct": 88.17,
+        "phishing_high_pct": 65.08
+      },
+      "threshold_groups": {
+        "group_d_homepage": {
+          "legit": {
+            "n": 5015,
+            "Low": 3510,
+            "Medium": 1254,
+            "High": 251,
+            "Low_pct": 69.99,
+            "Medium_pct": 25.0,
+            "High_pct": 5.0
+          },
+          "phishing": {
+            "n": 5047,
+            "Low": 1291,
+            "Medium": 1601,
+            "High": 2155,
+            "Low_pct": 25.58,
+            "Medium_pct": 31.72,
+            "High_pct": 42.7
+          },
+          "phishing_m_or_h_pct": 74.42,
+          "phishing_high_pct": 42.7
+        },
+        "group_d_path": {
+          "legit": {
+            "n": 7802,
+            "Low": 5461,
+            "Medium": 1950,
+            "High": 391,
+            "Low_pct": 69.99,
+            "Medium_pct": 24.99,
+            "High_pct": 5.01
+          },
+          "phishing": {
+            "n": 7770,
+            "Low": 154,
+            "Medium": 1101,
+            "High": 6515,
+            "Low_pct": 1.98,
+            "Medium_pct": 14.17,
+            "High_pct": 83.85
+          },
+          "phishing_m_or_h_pct": 98.02,
+          "phishing_high_pct": 83.85
+        },
+        "group_c": {
+          "legit": {
+            "n": 3183,
+            "Low": 2228,
+            "Medium": 795,
+            "High": 160,
+            "Low_pct": 70.0,
+            "Medium_pct": 24.98,
+            "High_pct": 5.03
+          },
+          "phishing": {
+            "n": 3183,
+            "Low": 447,
+            "Medium": 993,
+            "High": 1743,
+            "Low_pct": 14.04,
+            "Medium_pct": 31.2,
+            "High_pct": 54.76
+          },
+          "phishing_m_or_h_pct": 85.96,
+          "phishing_high_pct": 54.76
+        }
+      },
+      "slices": {
+        "public_hosting_group_c": {
+          "legit": {
+            "n": 3183,
+            "Low": 2228,
+            "Medium": 795,
+            "High": 160,
+            "Low_pct": 70.0,
+            "Medium_pct": 24.98,
+            "High_pct": 5.03
+          },
+          "phishing": {
+            "n": 3183,
+            "Low": 447,
+            "Medium": 993,
+            "High": 1743,
+            "Low_pct": 14.04,
+            "Medium_pct": 31.2,
+            "High_pct": 54.76
+          },
+          "phishing_m_or_h_pct": 85.96,
+          "phishing_high_pct": 54.76
+        },
+        "group_c_with_path": {
+          "legit": {
+            "n": 206,
+            "Low": 157,
+            "Medium": 30,
+            "High": 19,
+            "Low_pct": 76.21,
+            "Medium_pct": 14.56,
+            "High_pct": 9.22
+          },
+          "phishing": {
+            "n": 203,
+            "Low": 16,
+            "Medium": 36,
+            "High": 151,
+            "Low_pct": 7.88,
+            "Medium_pct": 17.73,
+            "High_pct": 74.38
+          },
+          "phishing_m_or_h_pct": 92.11,
+          "phishing_high_pct": 74.38
+        },
+        "group_d_with_path": {
+          "legit": {
+            "n": 7632,
+            "Low": 5359,
+            "Medium": 1889,
+            "High": 384,
+            "Low_pct": 70.22,
+            "Medium_pct": 24.75,
+            "High_pct": 5.03
+          },
+          "phishing": {
+            "n": 7594,
+            "Low": 152,
+            "Medium": 1066,
+            "High": 6376,
+            "Low_pct": 2.0,
+            "Medium_pct": 14.04,
+            "High_pct": 83.96
+          },
+          "phishing_m_or_h_pct": 98.0,
+          "phishing_high_pct": 83.96
+        },
+        "group_d_homepage": {
+          "legit": {
+            "n": 5015,
+            "Low": 3510,
+            "Medium": 1254,
+            "High": 251,
+            "Low_pct": 69.99,
+            "Medium_pct": 25.0,
+            "High_pct": 5.0
+          },
+          "phishing": {
+            "n": 5047,
+            "Low": 1291,
+            "Medium": 1601,
+            "High": 2155,
+            "Low_pct": 25.58,
+            "Medium_pct": 31.72,
+            "High_pct": 42.7
+          },
+          "phishing_m_or_h_pct": 74.42,
+          "phishing_high_pct": 42.7
+        },
+        "id_tld_all": {
+          "legit": {
+            "n": 402,
+            "Low": 292,
+            "Medium": 94,
+            "High": 16,
+            "Low_pct": 72.64,
+            "Medium_pct": 23.38,
+            "High_pct": 3.98
+          },
+          "phishing": {
+            "n": 404,
+            "Low": 59,
+            "Medium": 127,
+            "High": 218,
+            "Low_pct": 14.6,
+            "Medium_pct": 31.44,
+            "High_pct": 53.96
+          },
+          "phishing_m_or_h_pct": 85.4,
+          "phishing_high_pct": 53.96
+        },
+        "id_tld_my_id": {
+          "legit": {
+            "n": 191,
+            "Low": 128,
+            "Medium": 54,
+            "High": 9,
+            "Low_pct": 67.02,
+            "Medium_pct": 28.27,
+            "High_pct": 4.71
+          },
+          "phishing": {
+            "n": 212,
+            "Low": 28,
+            "Medium": 90,
+            "High": 94,
+            "Low_pct": 13.21,
+            "Medium_pct": 42.45,
+            "High_pct": 44.34
+          },
+          "phishing_m_or_h_pct": 86.79,
+          "phishing_high_pct": 44.34
+        },
+        "id_tld_web_id": {
+          "legit": {
+            "n": 21,
+            "Low": 12,
+            "Medium": 9,
+            "High": 0,
+            "Low_pct": 57.14,
+            "Medium_pct": 42.86,
+            "High_pct": 0.0
+          },
+          "phishing": {
+            "n": 21,
+            "Low": 2,
+            "Medium": 14,
+            "High": 5,
+            "Low_pct": 9.52,
+            "Medium_pct": 66.67,
+            "High_pct": 23.81
+          },
+          "phishing_m_or_h_pct": 90.48,
+          "phishing_high_pct": 23.81
+        },
+        "id_tld_other": {
+          "legit": {
+            "n": 190,
+            "Low": 152,
+            "Medium": 31,
+            "High": 7,
+            "Low_pct": 80.0,
+            "Medium_pct": 16.32,
+            "High_pct": 3.68
+          },
+          "phishing": {
+            "n": 171,
+            "Low": 29,
+            "Medium": 23,
+            "High": 119,
+            "Low_pct": 16.96,
+            "Medium_pct": 13.45,
+            "High_pct": 69.59
+          },
+          "phishing_m_or_h_pct": 83.04,
+          "phishing_high_pct": 69.59
+        },
+        "login_pages": {
+          "legit": {
+            "n": 382,
+            "Low": 250,
+            "Medium": 100,
+            "High": 32,
+            "Low_pct": 65.45,
+            "Medium_pct": 26.18,
+            "High_pct": 8.38
+          },
+          "phishing": {
+            "n": 378,
+            "Low": 12,
+            "Medium": 47,
+            "High": 319,
+            "Low_pct": 3.17,
+            "Medium_pct": 12.43,
+            "High_pct": 84.39
+          },
+          "phishing_m_or_h_pct": 96.82,
+          "phishing_high_pct": 84.39
+        },
+        "subdomains": {
+          "legit": {
+            "n": 3109,
+            "Low": 2292,
+            "Medium": 677,
+            "High": 140,
+            "Low_pct": 73.72,
+            "Medium_pct": 21.78,
+            "High_pct": 4.5
+          },
+          "phishing": {
+            "n": 3072,
+            "Low": 279,
+            "Medium": 655,
+            "High": 2138,
+            "Low_pct": 9.08,
+            "Medium_pct": 21.32,
+            "High_pct": 69.6
+          },
+          "phishing_m_or_h_pct": 90.92,
+          "phishing_high_pct": 69.6
+        },
+        "homepages": {
+          "legit": {
+            "n": 7985,
+            "Low": 5575,
+            "Medium": 2019,
+            "High": 391,
+            "Low_pct": 69.82,
+            "Medium_pct": 25.28,
+            "High_pct": 4.9
+          },
+          "phishing": {
+            "n": 8020,
+            "Low": 1720,
+            "Medium": 2556,
+            "High": 3744,
+            "Low_pct": 21.45,
+            "Medium_pct": 31.87,
+            "High_pct": 46.68
+          },
+          "phishing_m_or_h_pct": 78.55,
+          "phishing_high_pct": 46.68
+        }
+      }
+    }
+  },
+  "cross_source_train_only": {
+    "train_phiusiil_test_all": {
+      "n_train_legit": 8005,
+      "n_train_phish": 8787,
+      "n_test_legit": 7995,
+      "n_test_phish": 7213,
+      "thresholds_from_train_oof": {
+        "low": 0.39585,
+        "high": 0.67456
+      },
+      "pr_auc": 0.8666,
+      "roc_auc": 0.8713,
+      "distribution": {
+        "legit": {
+          "n": 7995,
+          "Low": 5626,
+          "Medium": 1930,
+          "High": 439,
+          "Low_pct": 70.37,
+          "Medium_pct": 24.14,
+          "High_pct": 5.49
+        },
+        "phishing": {
+          "n": 7213,
+          "Low": 1165,
+          "Medium": 2305,
+          "High": 3743,
+          "Low_pct": 16.15,
+          "Medium_pct": 31.96,
+          "High_pct": 51.89
+        },
+        "phishing_m_or_h_pct": 83.85,
+        "phishing_high_pct": 51.89
+      }
+    },
+    "train_all_test_phiusiil": {
+      "n_train_legit": 7995,
+      "n_train_phish": 7213,
+      "n_test_legit": 8005,
+      "n_test_phish": 8787,
+      "thresholds_from_train_oof": {
+        "low": 0.32254,
+        "high": 0.61304
+      },
+      "pr_auc": 0.8688,
+      "roc_auc": 0.8463,
+      "distribution": {
+        "legit": {
+          "n": 8005,
+          "Low": 5750,
+          "Medium": 1844,
+          "High": 411,
+          "Low_pct": 71.83,
+          "Medium_pct": 23.04,
+          "High_pct": 5.13
+        },
+        "phishing": {
+          "n": 8787,
+          "Low": 1850,
+          "Medium": 2677,
+          "High": 4260,
+          "Low_pct": 21.05,
+          "Medium_pct": 30.47,
+          "High_pct": 48.48
+        },
+        "phishing_m_or_h_pct": 78.95,
+        "phishing_high_pct": 48.48
+      }
+    }
+  },
+  "named_site_scores_raw_model": {
+    "https://www.google.com": {
+      "score": 0.1274,
+      "threshold_group": "group_d_homepage",
+      "raw_tier_a_global": "Low",
+      "raw_tier_b_per_group": "Low",
+      "hybrid_v3_tier_a": "Low",
+      "hybrid_v3_tier_b": "Low",
+      "group": "A"
+    },
+    "https://docs.python.org": {
+      "score": 0.2845,
+      "threshold_group": "group_d_homepage",
+      "raw_tier_a_global": "Low",
+      "raw_tier_b_per_group": "Low",
+      "hybrid_v3_tier_a": "Low",
+      "hybrid_v3_tier_b": "Low",
+      "group": "D"
+    },
+    "https://en.wikipedia.org": {
+      "score": 0.2656,
+      "threshold_group": "group_d_homepage",
+      "raw_tier_a_global": "Low",
+      "raw_tier_b_per_group": "Low",
+      "hybrid_v3_tier_a": "Low",
+      "hybrid_v3_tier_b": "Low",
+      "group": "D"
+    },
+    "https://github.com": {
+      "score": 0.3763,
+      "threshold_group": "group_d_homepage",
+      "raw_tier_a_global": "Medium",
+      "raw_tier_b_per_group": "Low",
+      "hybrid_v3_tier_a": "Medium",
+      "hybrid_v3_tier_b": "Low",
+      "group": "D"
+    },
+    "https://www.detik.com": {
+      "score": 0.309,
+      "threshold_group": "group_d_homepage",
+      "raw_tier_a_global": "Low",
+      "raw_tier_b_per_group": "Low",
+      "hybrid_v3_tier_a": "Low",
+      "hybrid_v3_tier_b": "Low",
+      "group": "D"
+    },
+    "https://news.detik.com": {
+      "score": 0.2527,
+      "threshold_group": "group_d_homepage",
+      "raw_tier_a_global": "Low",
+      "raw_tier_b_per_group": "Low",
+      "hybrid_v3_tier_a": "Low",
+      "hybrid_v3_tier_b": "Low",
+      "group": "D"
+    },
+    "https://www.kompas.com": {
+      "score": 0.1854,
+      "threshold_group": "group_d_homepage",
+      "raw_tier_a_global": "Low",
+      "raw_tier_b_per_group": "Low",
+      "hybrid_v3_tier_a": "Low",
+      "hybrid_v3_tier_b": "Low",
+      "group": "D"
+    },
+    "https://www.blibli.com": {
+      "score": 0.238,
+      "threshold_group": "group_d_homepage",
+      "raw_tier_a_global": "Low",
+      "raw_tier_b_per_group": "Low",
+      "hybrid_v3_tier_a": "Low",
+      "hybrid_v3_tier_b": "Low",
+      "group": "D"
+    },
+    "https://www.traveloka.com": {
+      "score": 0.2029,
+      "threshold_group": "group_d_homepage",
+      "raw_tier_a_global": "Low",
+      "raw_tier_b_per_group": "Low",
+      "hybrid_v3_tier_a": "Low",
+      "hybrid_v3_tier_b": "Low",
+      "group": "D"
+    },
+    "https://mail.google.com": {
+      "score": 0.3946,
+      "threshold_group": "group_d_homepage",
+      "raw_tier_a_global": "Medium",
+      "raw_tier_b_per_group": "Low",
+      "hybrid_v3_tier_a": "Low",
+      "hybrid_v3_tier_b": "Low",
+      "group": "A"
+    },
+    "https://ibank.klikbca.com": {
+      "score": 0.4848,
+      "threshold_group": "group_d_homepage",
+      "raw_tier_a_global": "Medium",
+      "raw_tier_b_per_group": "Medium",
+      "hybrid_v3_tier_a": "Low",
+      "hybrid_v3_tier_b": "Low",
+      "group": "A"
+    }
+  },
+  "winner_top30_features": {
+    "top_phishing": [
+      {
+        "feature": "h_ng__-10",
+        "coef": 5.1016
+      },
+      {
+        "feature": "p_ng__php ",
+        "coef": 3.7867
+      },
+      {
+        "feature": "tld__tld_ml",
+        "coef": 3.7866
+      },
+      {
+        "feature": "p_ng__.php ",
+        "coef": 3.7798
+      },
+      {
+        "feature": "p_ng__hp ",
+        "coef": 3.7378
+      },
+      {
+        "feature": "tld__tld_ga",
+        "coef": 3.593
+      },
+      {
+        "feature": "tld__tld_cf",
+        "coef": 3.5687
+      },
+      {
+        "feature": "h_ng__mail",
+        "coef": 3.5151
+      },
+      {
+        "feature": "p_ng__php",
+        "coef": 3.3156
+      },
+      {
+        "feature": "p_ng__.php",
+        "coef": 3.2741
+      },
+      {
+        "feature": "p_ng__.ph",
+        "coef": 3.2269
+      },
+      {
+        "feature": "tld__tld_tk",
+        "coef": 3.1794
+      },
+      {
+        "feature": "tld__tld_gq",
+        "coef": 3.1697
+      },
+      {
+        "feature": "p_ng__ /w",
+        "coef": 3.0667
+      },
+      {
+        "feature": "p_ng__wp-",
+        "coef": 2.9165
+      },
+      {
+        "feature": "p_ng__mail",
+        "coef": 2.8128
+      },
+      {
+        "feature": "p_ng__/wp-",
+        "coef": 2.7858
+      },
+      {
+        "feature": "tld__tld_top",
+        "coef": 2.762
+      },
+      {
+        "feature": "p_ng__mai",
+        "coef": 2.732
+      },
+      {
+        "feature": "h_ng__ta-",
+        "coef": 2.7211
+      },
+      {
+        "feature": "h_ng__ sb",
+        "coef": 2.6665
+      },
+      {
+        "feature": "p_ng__ /.",
+        "coef": 2.5868
+      },
+      {
+        "feature": "h_ng__mai",
+        "coef": 2.5415
+      },
+      {
+        "feature": "p_ng__/wp",
+        "coef": 2.4224
+      },
+      {
+        "feature": "p_ng__ /wp-",
+        "coef": 2.4112
+      },
+      {
+        "feature": "h_ng__ att",
+        "coef": 2.3736
+      },
+      {
+        "feature": "tld__tld_cn",
+        "coef": 2.3614
+      },
+      {
+        "feature": "p_ng__ /m",
+        "coef": 2.3076
+      },
+      {
+        "feature": "tld__tld_xyz",
+        "coef": 2.2888
+      },
+      {
+        "feature": "h_ng__dev-",
+        "coef": 2.2846
+      }
+    ],
+    "top_legit": [
+      {
+        "feature": "h_ng__.go",
+        "coef": -3.2954
+      },
+      {
+        "feature": "h_ng__ m.",
+        "coef": -2.8619
+      },
+      {
+        "feature": "p_ng__ /ind",
+        "coef": -2.7598
+      },
+      {
+        "feature": "p_ng__en/",
+        "coef": -2.6387
+      },
+      {
+        "feature": "p_ng__er-",
+        "coef": -2.5359
+      },
+      {
+        "feature": "p_ng__/en/",
+        "coef": -2.4848
+      },
+      {
+        "feature": "tld__tld_edu",
+        "coef": -2.4027
+      },
+      {
+        "feature": "p_ng__/ta",
+        "coef": -2.3271
+      },
+      {
+        "feature": "p_ng__-ma",
+        "coef": -2.1942
+      },
+      {
+        "feature": "h_ng__edu",
+        "coef": -2.1879
+      },
+      {
+        "feature": "h_ng__gol",
+        "coef": -2.1872
+      },
+      {
+        "feature": "p_ng__news",
+        "coef": -2.184
+      },
+      {
+        "feature": "p_ng__201",
+        "coef": -2.1623
+      },
+      {
+        "feature": "tld__tld_lg.jp",
+        "coef": -2.1497
+      },
+      {
+        "feature": "p_ng__ari",
+        "coef": -2.1267
+      },
+      {
+        "feature": "h_ng__ix.",
+        "coef": -2.118
+      },
+      {
+        "feature": "h_ng__.gov",
+        "coef": -2.1145
+      },
+      {
+        "feature": "h_ng__.com ",
+        "coef": -2.1068
+      },
+      {
+        "feature": "h_ng__com ",
+        "coef": -2.1068
+      },
+      {
+        "feature": "p_ng__en-",
+        "coef": -2.1065
+      },
+      {
+        "feature": "h_ng__om ",
+        "coef": -2.0589
+      },
+      {
+        "feature": "h_ng__fan",
+        "coef": -2.0571
+      },
+      {
+        "feature": "h_ng__.jp ",
+        "coef": -2.0546
+      },
+      {
+        "feature": "h_ng__jp ",
+        "coef": -2.0546
+      },
+      {
+        "feature": "p_ng__ed-",
+        "coef": -2.0533
+      },
+      {
+        "feature": "tld__tld_cz",
+        "coef": -2.0519
+      },
+      {
+        "feature": "p_ng__ter",
+        "coef": -2.0511
+      },
+      {
+        "feature": "p_ng__le-",
+        "coef": -2.0408
+      },
+      {
+        "feature": "p_ng__an-",
+        "coef": -2.0401
+      },
+      {
+        "feature": "h_ng__hub",
+        "coef": -2.04
+      }
+    ]
+  },
+  "test_split_touched": false
+}

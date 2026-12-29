@@ -1,0 +1,643 @@
+{
+  "plan": {
+    "created_at_utc": "2026-12-29T12:45:11+00:00",
+    "seed": 20261229,
+    "sample_size_target": 5000,
+    "max_per_registered_domain": 1,
+    "legit_source": "Wikipedia Indonesia externallinks (dumps.wikimedia.org/idwiki/latest/idwiki-latest-externallinks.sql.gz)",
+    "legit_dump_sha256": "571329959fb3de1bbc0f8b67a2289f96423cdb76fb0fd3798ffa85df6ad33066",
+    "legit_dump_bytes": 314514159,
+    "excluded_overlap_file": "data/raw/phase2_v3/dataset_v3.csv (all splits: train + test)",
+    "excluded_overlap_sha256": "8138fb52b5061b0aa6a876e8c26ec94ca5e5003dc341d32d58e80923b6c61e02",
+    "model_version": "logreg_ngram_tld-v3",
+    "model_sha256": "bd5db644b5914b2e25ba03b8201bddf1ff85bb3a8c98f09c179a1980255cab83",
+    "config_version": "hybrid-v3-selected",
+    "config_sha256": "566f74effabc050fbb4c872cf69227c920788c526ae0a0095f6212784d0b5241",
+    "openphish_status": "NOT_RUN_TERMS_RESTRICTED",
+    "openphish_reason": "Ketentuan OpenPhish Community Feed melarang penggunaan untuk pengembangan produk atau perlindungan pelanggan komersial dan melarang redistribusi feed mentah. Karena TahanKlik dirancang sebagai layanan web publik, feed tidak diunduh tanpa izin/keputusan pemilik proyek, dan tidak ada sumber pengganti yang dipilih sendiri."
+  },
+  "pool_stats": {
+    "schema_mode": "new",
+    "columns": [
+      "el_id",
+      "el_from",
+      "el_to_domain_index",
+      "el_to_path"
+    ],
+    "total_sql_rows": 12699414,
+    "valid_public_http_rows": 12684725,
+    "excluded_overlap_v3_rows": 1520696,
+    "unique_unseen_domains": 363253,
+    "sampled_urls": 5000
+  },
+  "legit_idwiki_hybrid": {
+    "semua": {
+      "n": 5000,
+      "Low": {
+        "count": 3796,
+        "pct": 75.92,
+        "ci95_pct": [
+          74.72,
+          77.08
+        ]
+      },
+      "Medium": {
+        "count": 869,
+        "pct": 17.38,
+        "ci95_pct": [
+          16.35,
+          18.46
+        ]
+      },
+      "High": {
+        "count": 335,
+        "pct": 6.7,
+        "ci95_pct": [
+          6.04,
+          7.43
+        ]
+      },
+      "Unknown": {
+        "count": 0,
+        "pct": 0.0,
+        "ci95_pct": [
+          0.0,
+          0.08
+        ]
+      }
+    },
+    "tld_id": {
+      "n": 307,
+      "Low": {
+        "count": 272,
+        "pct": 88.6,
+        "ci95_pct": [
+          84.56,
+          91.69
+        ]
+      },
+      "Medium": {
+        "count": 27,
+        "pct": 8.79,
+        "ci95_pct": [
+          6.11,
+          12.49
+        ]
+      },
+      "High": {
+        "count": 8,
+        "pct": 2.61,
+        "ci95_pct": [
+          1.33,
+          5.06
+        ]
+      },
+      "Unknown": {
+        "count": 0,
+        "pct": 0.0,
+        "ci95_pct": [
+          0.0,
+          1.24
+        ]
+      }
+    },
+    "homepage": {
+      "n": 1469,
+      "Low": {
+        "count": 1019,
+        "pct": 69.37,
+        "ci95_pct": [
+          66.96,
+          71.67
+        ]
+      },
+      "Medium": {
+        "count": 386,
+        "pct": 26.28,
+        "ci95_pct": [
+          24.09,
+          28.59
+        ]
+      },
+      "High": {
+        "count": 64,
+        "pct": 4.36,
+        "ci95_pct": [
+          3.43,
+          5.53
+        ]
+      },
+      "Unknown": {
+        "count": 0,
+        "pct": 0.0,
+        "ci95_pct": [
+          0.0,
+          0.26
+        ]
+      }
+    },
+    "ber_path": {
+      "n": 3531,
+      "Low": {
+        "count": 2777,
+        "pct": 78.65,
+        "ci95_pct": [
+          77.26,
+          79.97
+        ]
+      },
+      "Medium": {
+        "count": 483,
+        "pct": 13.68,
+        "ci95_pct": [
+          12.58,
+          14.85
+        ]
+      },
+      "High": {
+        "count": 271,
+        "pct": 7.67,
+        "ci95_pct": [
+          6.84,
+          8.6
+        ]
+      },
+      "Unknown": {
+        "count": 0,
+        "pct": 0.0,
+        "ci95_pct": [
+          0.0,
+          0.11
+        ]
+      }
+    }
+  },
+  "legit_idwiki_model_only": {
+    "semua": {
+      "n": 5000,
+      "Low": {
+        "count": 3802,
+        "pct": 76.04,
+        "ci95_pct": [
+          74.84,
+          77.2
+        ]
+      },
+      "Medium": {
+        "count": 862,
+        "pct": 17.24,
+        "ci95_pct": [
+          16.22,
+          18.31
+        ]
+      },
+      "High": {
+        "count": 336,
+        "pct": 6.72,
+        "ci95_pct": [
+          6.06,
+          7.45
+        ]
+      },
+      "Unknown": {
+        "count": 0,
+        "pct": 0.0,
+        "ci95_pct": [
+          0.0,
+          0.08
+        ]
+      }
+    },
+    "tld_id": {
+      "n": 307,
+      "Low": {
+        "count": 272,
+        "pct": 88.6,
+        "ci95_pct": [
+          84.56,
+          91.69
+        ]
+      },
+      "Medium": {
+        "count": 27,
+        "pct": 8.79,
+        "ci95_pct": [
+          6.11,
+          12.49
+        ]
+      },
+      "High": {
+        "count": 8,
+        "pct": 2.61,
+        "ci95_pct": [
+          1.33,
+          5.06
+        ]
+      },
+      "Unknown": {
+        "count": 0,
+        "pct": 0.0,
+        "ci95_pct": [
+          0.0,
+          1.24
+        ]
+      }
+    },
+    "homepage": {
+      "n": 1469,
+      "Low": {
+        "count": 1019,
+        "pct": 69.37,
+        "ci95_pct": [
+          66.96,
+          71.67
+        ]
+      },
+      "Medium": {
+        "count": 386,
+        "pct": 26.28,
+        "ci95_pct": [
+          24.09,
+          28.59
+        ]
+      },
+      "High": {
+        "count": 64,
+        "pct": 4.36,
+        "ci95_pct": [
+          3.43,
+          5.53
+        ]
+      },
+      "Unknown": {
+        "count": 0,
+        "pct": 0.0,
+        "ci95_pct": [
+          0.0,
+          0.26
+        ]
+      }
+    },
+    "ber_path": {
+      "n": 3531,
+      "Low": {
+        "count": 2783,
+        "pct": 78.82,
+        "ci95_pct": [
+          77.44,
+          80.13
+        ]
+      },
+      "Medium": {
+        "count": 476,
+        "pct": 13.48,
+        "ci95_pct": [
+          12.39,
+          14.65
+        ]
+      },
+      "High": {
+        "count": 272,
+        "pct": 7.7,
+        "ci95_pct": [
+          6.87,
+          8.63
+        ]
+      },
+      "Unknown": {
+        "count": 0,
+        "pct": 0.0,
+        "ci95_pct": [
+          0.0,
+          0.11
+        ]
+      }
+    }
+  },
+  "wrong_legit_examples_high_defanged": [
+    {
+      "url_defanged": "hxxp://www[.]funiculars[.]net/line[.]php?id=276",
+      "host_group": "D",
+      "model_tier": "High",
+      "rules": [
+        "no_https"
+      ]
+    },
+    {
+      "url_defanged": "hxxp://thethirdrail[.]net/9909/westend1[.]htm",
+      "host_group": "D",
+      "model_tier": "High",
+      "rules": [
+        "no_https"
+      ]
+    },
+    {
+      "url_defanged": "hxxp://www[.]calvary-act[.]com[.]au/public[.]html",
+      "host_group": "D",
+      "model_tier": "High",
+      "rules": [
+        "no_https"
+      ]
+    },
+    {
+      "url_defanged": "hxxp://www[.]rothschild[.]info/home/",
+      "host_group": "D",
+      "model_tier": "High",
+      "rules": [
+        "no_https"
+      ]
+    },
+    {
+      "url_defanged": "hxxp://www[.]tubaocreditcooperative[.]com/content[.]php?content_id=37",
+      "host_group": "D",
+      "model_tier": "High",
+      "rules": [
+        "no_https"
+      ]
+    },
+    {
+      "url_defanged": "hxxp://www[.]plexoft[.]com/SBF/J02[.]html",
+      "host_group": "D",
+      "model_tier": "High",
+      "rules": [
+        "no_https"
+      ]
+    },
+    {
+      "url_defanged": "hxxp://www[.]service-ac[.]biz/",
+      "host_group": "D",
+      "model_tier": "High",
+      "rules": [
+        "no_https"
+      ]
+    },
+    {
+      "url_defanged": "hxxp://www[.]armin-schwarz-driving-experience[.]com/",
+      "host_group": "D",
+      "model_tier": "High",
+      "rules": [
+        "no_https"
+      ]
+    },
+    {
+      "url_defanged": "hxxp://www[.]lumberwoods[.]com/p25[.]htm",
+      "host_group": "D",
+      "model_tier": "High",
+      "rules": [
+        "no_https"
+      ]
+    },
+    {
+      "url_defanged": "hxxp://robert-pfeffer[.]net/schriftarten/englisch/index[.]html",
+      "host_group": "D",
+      "model_tier": "High",
+      "rules": [
+        "no_https"
+      ]
+    },
+    {
+      "url_defanged": "hxxp://www[.]citigroup[.]com/citigroup/corporate/history/banamex[.]htm",
+      "host_group": "D",
+      "model_tier": "High",
+      "rules": [
+        "no_https"
+      ]
+    },
+    {
+      "url_defanged": "hxxp://pullmanproject[.]com/",
+      "host_group": "D",
+      "model_tier": "High",
+      "rules": [
+        "no_https"
+      ]
+    },
+    {
+      "url_defanged": "hxxp://www[.]tobyjohnson[.]com/sufidancing[.]html",
+      "host_group": "D",
+      "model_tier": "High",
+      "rules": [
+        "no_https"
+      ]
+    },
+    {
+      "url_defanged": "hxxp://menzajamz[.]com/site/nm/bio[.]html",
+      "host_group": "D",
+      "model_tier": "High",
+      "rules": [
+        "no_https"
+      ]
+    },
+    {
+      "url_defanged": "hxxp://www[.]antonwebern[.]com/assets/webernBio[.]pdf",
+      "host_group": "D",
+      "model_tier": "High",
+      "rules": [
+        "no_https"
+      ]
+    },
+    {
+      "url_defanged": "hxxp://www[.]newellrubbermaid[.]com/Images/UploadedDocument/DOC000269[.]pdf",
+      "host_group": "D",
+      "model_tier": "High",
+      "rules": [
+        "no_https"
+      ]
+    },
+    {
+      "url_defanged": "hxxp://www[.]jewsagainstzionism[.]com/resources/onlinebooks/guardians_of_the_city[.]cfm",
+      "host_group": "D",
+      "model_tier": "High",
+      "rules": [
+        "no_https"
+      ]
+    },
+    {
+      "url_defanged": "hxxp://www[.]rodellevanilla[.]com/GrowingRegions[.]htm",
+      "host_group": "D",
+      "model_tier": "High",
+      "rules": [
+        "no_https"
+      ]
+    },
+    {
+      "url_defanged": "hxxp://www[.]onj-airterminal[.]com/run/index[.]shtml",
+      "host_group": "D",
+      "model_tier": "High",
+      "rules": [
+        "no_https"
+      ]
+    },
+    {
+      "url_defanged": "hxxp://www[.]pierisproject[.]org/",
+      "host_group": "D",
+      "model_tier": "High",
+      "rules": [
+        "no_https"
+      ]
+    }
+  ],
+  "wrong_legit_examples_medium_defanged": [
+    {
+      "url_defanged": "hxxp://www[.]pyrenea[.]fr/villages/bulan[.]htm",
+      "host_group": "D",
+      "model_tier": "Medium",
+      "rules": [
+        "no_https"
+      ]
+    },
+    {
+      "url_defanged": "hxxps://cdn[.]wildapricot[.]com/229648/resources/Documents/EDEN[.]Spring[.]2019[.]vol22[.]no[.]2[.]DIGITAL[.]pdf?version=1556941443000&Policy=eyJTdGF0ZW1lbnQiOiBbeyJSZXNvdXJjZSI6Imh0dHBzOi8vY2RuLndpbGRhcHJpY290LmNvbS8yMjk2NDgvcmVzb3VyY2VzL0RvY3VtZW50cy9FREVOLlNwcmluZy4yMDE5LnZvbDIyLm5vLjIuRElHSVRBTC5wZGY~dmVyc2lvbj0xNTU2OTQxNDQzMDAwIiwiQ29uZGl0aW9uIjp7IkRhdGVMZXNzVGhhbiI6eyJBV1M6RXBvY2hUaW1lIjoxNzYyNjgyMjA2fSwiSXBBZGRyZXNzIjp7IkFXUzpTb3VyY2VJcCI6IjAuMC4wLjAvMCJ9fX1dfQ__&Signature=UGz2R12zERQsYPphQXoU61N6CU~C0UQJYEAfPd9oUQvvJlXdtHjM39QUus5GN9B6v1-39uHLj4ug3ZN1Ob~2EAtJVFMn0XjHSsmxxqXxWMbFUYPYWZemVlByrsSyXnTnGeqoMux2EpAksXMNlZcqke1V3w69sLNjQD8bMcP~J~ukDkpTF6TqS4Ogan~lg7wXVKQsTijeQTk~x7p5dJsPoqwD7Nzkxg6sikP8a26lxSffmxweAfTWAUX5avW4jrkSjxujv1wihmj7IMw1MnYiiqQoHJuUP7aK887~NO96hVh9ciaXm3RMH73mxjiCbCBK~LzkIVEF7u36MrT9evegkw__&Key-Pair-Id=K27MGQSHTHAGGF#page=3",
+      "host_group": "D",
+      "model_tier": "Medium",
+      "rules": [
+        "long_or_encoded"
+      ]
+    },
+    {
+      "url_defanged": "hxxp://www[.]ftconferences[.]com/Rio2012/speakerdetails/3273/",
+      "host_group": "D",
+      "model_tier": "Medium",
+      "rules": [
+        "no_https"
+      ]
+    },
+    {
+      "url_defanged": "hxxp://www[.]onychophora[.]com/list[.]htm",
+      "host_group": "D",
+      "model_tier": "Medium",
+      "rules": [
+        "no_https"
+      ]
+    },
+    {
+      "url_defanged": "hxxp://enterprisepost[.]com/science/science/subra-suresh-confirmed-as-nsf-director[.]html",
+      "host_group": "D",
+      "model_tier": "Medium",
+      "rules": [
+        "no_https"
+      ]
+    },
+    {
+      "url_defanged": "hxxp://www[.]vipec[.]com/",
+      "host_group": "D",
+      "model_tier": "Medium",
+      "rules": [
+        "no_https"
+      ]
+    },
+    {
+      "url_defanged": "hxxp://thenewobjectivity[.]com/pdf/marx[.]pdf",
+      "host_group": "D",
+      "model_tier": "Medium",
+      "rules": [
+        "no_https"
+      ]
+    },
+    {
+      "url_defanged": "hxxp://www[.]johnbillingsley[.]net/",
+      "host_group": "D",
+      "model_tier": "Medium",
+      "rules": [
+        "no_https"
+      ]
+    },
+    {
+      "url_defanged": "hxxps://bumikarsa[.]co[.]id/id",
+      "host_group": "D",
+      "model_tier": "Medium",
+      "rules": []
+    },
+    {
+      "url_defanged": "hxxp://www[.]vebjorn-sand[.]com/dreamsofthemaster[.]html",
+      "host_group": "D",
+      "model_tier": "Medium",
+      "rules": [
+        "no_https"
+      ]
+    },
+    {
+      "url_defanged": "hxxp://www[.]figureskatersonline[.]com/ashleywagner/",
+      "host_group": "D",
+      "model_tier": "Medium",
+      "rules": [
+        "no_https"
+      ]
+    },
+    {
+      "url_defanged": "hxxp://infoinkamu[.]com/",
+      "host_group": "D",
+      "model_tier": "Medium",
+      "rules": [
+        "no_https"
+      ]
+    },
+    {
+      "url_defanged": "hxxps://www[.]worldcleanupday[.]org/",
+      "host_group": "D",
+      "model_tier": "Medium",
+      "rules": []
+    },
+    {
+      "url_defanged": "hxxp://upcyclesantafe[.]org/ecobrick-it/",
+      "host_group": "D",
+      "model_tier": "Medium",
+      "rules": [
+        "no_https"
+      ]
+    },
+    {
+      "url_defanged": "hxxp://www[.]yue365[.]com/mingxing/ziliao/28286[.]shtml",
+      "host_group": "D",
+      "model_tier": "Medium",
+      "rules": [
+        "no_https"
+      ]
+    },
+    {
+      "url_defanged": "hxxp://mobi-pad[.]com/",
+      "host_group": "D",
+      "model_tier": "Medium",
+      "rules": [
+        "no_https"
+      ]
+    },
+    {
+      "url_defanged": "hxxp://www[.]karpacz[.]net/#kamera",
+      "host_group": "D",
+      "model_tier": "Medium",
+      "rules": [
+        "no_https"
+      ]
+    },
+    {
+      "url_defanged": "hxxp://www[.]nazimhikmet[.]com/",
+      "host_group": "D",
+      "model_tier": "Medium",
+      "rules": [
+        "no_https"
+      ]
+    },
+    {
+      "url_defanged": "hxxp://www[.]jsbi[.]org/pdfs/journal1/GIW01/GIW01F15[.]html",
+      "host_group": "D",
+      "model_tier": "Medium",
+      "rules": [
+        "no_https"
+      ]
+    },
+    {
+      "url_defanged": "hxxp://4bhe[.]com/",
+      "host_group": "D",
+      "model_tier": "Medium",
+      "rules": [
+        "no_https"
+      ]
+    }
+  ],
+  "total_false_high": 335,
+  "total_false_medium": 869,
+  "phishing_eval": {
+    "status": "NOT_RUN_TERMS_RESTRICTED",
+    "note": "Ketentuan OpenPhish Community Feed melarang penggunaan untuk pengembangan produk atau perlindungan pelanggan komersial dan melarang redistribusi feed mentah. Karena TahanKlik dirancang sebagai layanan web publik, feed tidak diunduh tanpa izin/keputusan pemilik proyek, dan tidak ada sumber pengganti yang dipilih sendiri."
+  }
+}

@@ -1,0 +1,149 @@
+{
+  "total_lines_scanned": 785717,
+  "buckets": {
+    "official_all": {
+      "n": 654,
+      "Low": 25,
+      "Medium": 313,
+      "High": 316,
+      "Unknown": 0,
+      "Low_pct": 3.82,
+      "Medium_pct": 47.86,
+      "High_pct": 48.32,
+      "M_or_H_pct": 96.18
+    },
+    "official_group_a": {
+      "n": 25,
+      "Low": 24,
+      "Medium": 1,
+      "High": 0,
+      "Unknown": 0,
+      "Low_pct": 96.0,
+      "Medium_pct": 4.0,
+      "High_pct": 0.0,
+      "M_or_H_pct": 4.0
+    },
+    "official_group_b": {
+      "n": 72,
+      "Low": 0,
+      "Medium": 72,
+      "High": 0,
+      "Unknown": 0,
+      "Low_pct": 0.0,
+      "Medium_pct": 100.0,
+      "High_pct": 0.0,
+      "M_or_H_pct": 100.0
+    },
+    "official_group_c": {
+      "n": 555,
+      "Low": 0,
+      "Medium": 240,
+      "High": 315,
+      "Unknown": 0,
+      "Low_pct": 0.0,
+      "Medium_pct": 43.24,
+      "High_pct": 56.76,
+      "M_or_H_pct": 100.0
+    },
+    "official_polri_other_sub": {
+      "n": 2,
+      "Low": 1,
+      "Medium": 0,
+      "High": 1,
+      "Unknown": 0,
+      "Low_pct": 50.0,
+      "Medium_pct": 0.0,
+      "High_pct": 50.0,
+      "M_or_H_pct": 50.0
+    },
+    "popular_all": {
+      "n": 30,
+      "Low": 2,
+      "Medium": 5,
+      "High": 23,
+      "Unknown": 0,
+      "Low_pct": 6.67,
+      "Medium_pct": 16.67,
+      "High_pct": 76.67,
+      "M_or_H_pct": 93.33
+    },
+    "popular_inst_bare_www": {
+      "n": 0,
+      "Low": 0,
+      "Medium": 0,
+      "High": 0,
+      "Unknown": 0,
+      "Low_pct": 0.0,
+      "Medium_pct": 0.0,
+      "High_pct": 0.0,
+      "M_or_H_pct": 0.0
+    },
+    "popular_inst_sub": {
+      "n": 30,
+      "Low": 2,
+      "Medium": 5,
+      "High": 23,
+      "Unknown": 0,
+      "Low_pct": 6.67,
+      "Medium_pct": 16.67,
+      "High_pct": 76.67,
+      "M_or_H_pct": 93.33
+    },
+    "popular_other": {
+      "n": 0,
+      "Low": 0,
+      "Medium": 0,
+      "High": 0,
+      "Unknown": 0,
+      "Low_pct": 0.0,
+      "Medium_pct": 0.0,
+      "High_pct": 0.0,
+      "M_or_H_pct": 0.0
+    },
+    "crux_both_all": {
+      "n": 153,
+      "Low": 18,
+      "Medium": 109,
+      "High": 26,
+      "Unknown": 0,
+      "Low_pct": 11.76,
+      "Medium_pct": 71.24,
+      "High_pct": 16.99,
+      "M_or_H_pct": 88.24
+    }
+  },
+  "low_examples_defanged": {
+    "official_group_a": [
+      "hxxp://account[.]docusign[.]com",
+      "hxxp://activity[.]mobilelegends[.]com/en/springsale",
+      "hxxp://ajax[.]googleapis[.]com/ajax/libs/jquery/1.11.2/jquery.min.js",
+      "hxxp://awareness[.]pln[.]co[.]id/e0pbsj5jj9ltxucy",
+      "hxxp://click[.]email[.]microsoftonline[.]com/?qs=952a68ed83e8196e9bbca00a62887da530f044c98b06e0702179efc7e30ce6457dbd9d8122ff197bb7fc74c83b80a6d5172892a70ed8e4e0c1ca2da57c1058db",
+      "hxxp://ff[.]garena[.]com/en",
+      "hxxp://ff[.]garena[.]com/others/policy/en",
+      "hxxp://ffshare[.]garena[.]com",
+      "hxxp://m[.]mobilelegends[.]com/en",
+      "hxxp://play[.]mobilelegends[.]com/events/2022515mworld/entry3"
+    ],
+    "official_polri_other_sub": [
+      "hxxp://ditlantas[.]jateng[.]polri[.]go[.]id/olui2.fs/benefits.ml.com"
+    ],
+    "popular_inst_sub": [
+      "hxxp://blogs[.]itb[.]ac[.]id/tambahilmu/2021/05/29/trik-rahasia-pubg-mobile-agar-sering-menang-hasilin-duit",
+      "hxxps://s[.]kemkes[.]go[.]id/75sxure"
+    ],
+    "popular_other": [],
+    "crux_both_all": [
+      "hxxp://12[.]netlify[.]com",
+      "hxxp://ajax[.]googleapis[.]com/ajax/libs/jquery/1.11.2/jquery.min.js",
+      "hxxp://ff[.]garena[.]com/en",
+      "hxxp://ff[.]garena[.]com/others/policy/en",
+      "hxxp://ffshare[.]garena[.]com",
+      "hxxp://groups[.]csail[.]mit[.]edu/mac/ftpdir/scm",
+      "hxxp://ia801505[.]us[.]archive[.]org/35/items/Trading.mm/Trading.mm.html",
+      "hxxp://m[.]apkpure[.]com/pubg-mobile-4-android-apk/com.tencent.ig/download",
+      "hxxp://m[.]apkpure[.]com/pubg-mobile-4-android-apk/com.tencent.ig/download/15106-APK-7465bb38a4cb3ba6e5597d001d0c38b1?from=variants/version",
+      "hxxp://m[.]apkpure[.]com/pubg-mobile-4-android-i/com.tencent.ig/download"
+    ]
+  }
+}

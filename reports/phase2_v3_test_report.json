@@ -1,0 +1,680 @@
+{
+  "n_test": 8000,
+  "model_version": "logreg_ngram_tld-v3",
+  "model_sha256": "bd5db644b5914b2e25ba03b8201bddf1ff85bb3a8c98f09c179a1980255cab83",
+  "config_sha256": "b83c6e80ba87c83f776083321e494a792f07b19a9e222c2a090949a77d573212",
+  "pr_auc": 0.9231,
+  "roc_auc": 0.9164,
+  "a_global": {
+    "overall": {
+      "legit": {
+        "n": 4000,
+        "Low": 2820,
+        "Medium": 962,
+        "High": 218,
+        "Low_pct": 70.5,
+        "Medium_pct": 24.05,
+        "High_pct": 5.45
+      },
+      "phishing": {
+        "n": 4000,
+        "Low": 367,
+        "Medium": 972,
+        "High": 2661,
+        "Low_pct": 9.18,
+        "Medium_pct": 24.3,
+        "High_pct": 66.53
+      },
+      "phishing_m_or_h_pct": 90.83,
+      "phishing_high_pct": 66.53
+    },
+    "threshold_groups": {
+      "group_d_homepage": {
+        "legit": {
+          "n": 1244,
+          "Low": 602,
+          "Medium": 530,
+          "High": 112,
+          "Low_pct": 48.39,
+          "Medium_pct": 42.6,
+          "High_pct": 9.0
+        },
+        "phishing": {
+          "n": 1212,
+          "Low": 180,
+          "Medium": 448,
+          "High": 584,
+          "Low_pct": 14.85,
+          "Medium_pct": 36.96,
+          "High_pct": 48.18
+        },
+        "phishing_m_or_h_pct": 85.14,
+        "phishing_high_pct": 48.18
+      },
+      "group_d_path": {
+        "legit": {
+          "n": 1939,
+          "Low": 1673,
+          "Medium": 203,
+          "High": 63,
+          "Low_pct": 86.28,
+          "Medium_pct": 10.47,
+          "High_pct": 3.25
+        },
+        "phishing": {
+          "n": 1971,
+          "Low": 114,
+          "Medium": 276,
+          "High": 1581,
+          "Low_pct": 5.78,
+          "Medium_pct": 14.0,
+          "High_pct": 80.21
+        },
+        "phishing_m_or_h_pct": 94.21,
+        "phishing_high_pct": 80.21
+      },
+      "group_c": {
+        "legit": {
+          "n": 817,
+          "Low": 545,
+          "Medium": 229,
+          "High": 43,
+          "Low_pct": 66.71,
+          "Medium_pct": 28.03,
+          "High_pct": 5.26
+        },
+        "phishing": {
+          "n": 817,
+          "Low": 73,
+          "Medium": 248,
+          "High": 496,
+          "Low_pct": 8.94,
+          "Medium_pct": 30.35,
+          "High_pct": 60.71
+        },
+        "phishing_m_or_h_pct": 91.06,
+        "phishing_high_pct": 60.71
+      }
+    },
+    "slices": {
+      "public_hosting_group_c": {
+        "legit": {
+          "n": 817,
+          "Low": 545,
+          "Medium": 229,
+          "High": 43,
+          "Low_pct": 66.71,
+          "Medium_pct": 28.03,
+          "High_pct": 5.26
+        },
+        "phishing": {
+          "n": 817,
+          "Low": 73,
+          "Medium": 248,
+          "High": 496,
+          "Low_pct": 8.94,
+          "Medium_pct": 30.35,
+          "High_pct": 60.71
+        },
+        "phishing_m_or_h_pct": 91.06,
+        "phishing_high_pct": 60.71
+      },
+      "group_c_with_path": {
+        "legit": {
+          "n": 44,
+          "Low": 27,
+          "Medium": 12,
+          "High": 5,
+          "Low_pct": 61.36,
+          "Medium_pct": 27.27,
+          "High_pct": 11.36
+        },
+        "phishing": {
+          "n": 47,
+          "Low": 4,
+          "Medium": 3,
+          "High": 40,
+          "Low_pct": 8.51,
+          "Medium_pct": 6.38,
+          "High_pct": 85.11
+        },
+        "phishing_m_or_h_pct": 91.49,
+        "phishing_high_pct": 85.11
+      },
+      "group_d_with_path": {
+        "legit": {
+          "n": 1885,
+          "Low": 1623,
+          "Medium": 200,
+          "High": 62,
+          "Low_pct": 86.1,
+          "Medium_pct": 10.61,
+          "High_pct": 3.29
+        },
+        "phishing": {
+          "n": 1923,
+          "Low": 110,
+          "Medium": 269,
+          "High": 1544,
+          "Low_pct": 5.72,
+          "Medium_pct": 13.99,
+          "High_pct": 80.29
+        },
+        "phishing_m_or_h_pct": 94.28,
+        "phishing_high_pct": 80.29
+      },
+      "group_d_homepage": {
+        "legit": {
+          "n": 1244,
+          "Low": 602,
+          "Medium": 530,
+          "High": 112,
+          "Low_pct": 48.39,
+          "Medium_pct": 42.6,
+          "High_pct": 9.0
+        },
+        "phishing": {
+          "n": 1212,
+          "Low": 180,
+          "Medium": 448,
+          "High": 584,
+          "Low_pct": 14.85,
+          "Medium_pct": 36.96,
+          "High_pct": 48.18
+        },
+        "phishing_m_or_h_pct": 85.14,
+        "phishing_high_pct": 48.18
+      },
+      "id_tld_all": {
+        "legit": {
+          "n": 95,
+          "Low": 43,
+          "Medium": 43,
+          "High": 9,
+          "Low_pct": 45.26,
+          "Medium_pct": 45.26,
+          "High_pct": 9.47
+        },
+        "phishing": {
+          "n": 93,
+          "Low": 10,
+          "Medium": 23,
+          "High": 60,
+          "Low_pct": 10.75,
+          "Medium_pct": 24.73,
+          "High_pct": 64.52
+        },
+        "phishing_m_or_h_pct": 89.25,
+        "phishing_high_pct": 64.52
+      },
+      "id_tld_my_id": {
+        "legit": {
+          "n": 59,
+          "Low": 19,
+          "Medium": 34,
+          "High": 6,
+          "Low_pct": 32.2,
+          "Medium_pct": 57.63,
+          "High_pct": 10.17
+        },
+        "phishing": {
+          "n": 38,
+          "Low": 3,
+          "Medium": 12,
+          "High": 23,
+          "Low_pct": 7.89,
+          "Medium_pct": 31.58,
+          "High_pct": 60.53
+        },
+        "phishing_m_or_h_pct": 92.11,
+        "phishing_high_pct": 60.53
+      },
+      "id_tld_web_id": {
+        "legit": {
+          "n": 5,
+          "Low": 1,
+          "Medium": 3,
+          "High": 1,
+          "Low_pct": 20.0,
+          "Medium_pct": 60.0,
+          "High_pct": 20.0
+        },
+        "phishing": {
+          "n": 5,
+          "Low": 1,
+          "Medium": 2,
+          "High": 2,
+          "Low_pct": 20.0,
+          "Medium_pct": 40.0,
+          "High_pct": 40.0
+        },
+        "phishing_m_or_h_pct": 80.0,
+        "phishing_high_pct": 40.0
+      },
+      "id_tld_other": {
+        "legit": {
+          "n": 31,
+          "Low": 23,
+          "Medium": 6,
+          "High": 2,
+          "Low_pct": 74.19,
+          "Medium_pct": 19.35,
+          "High_pct": 6.45
+        },
+        "phishing": {
+          "n": 50,
+          "Low": 6,
+          "Medium": 9,
+          "High": 35,
+          "Low_pct": 12.0,
+          "Medium_pct": 18.0,
+          "High_pct": 70.0
+        },
+        "phishing_m_or_h_pct": 88.0,
+        "phishing_high_pct": 70.0
+      },
+      "login_pages": {
+        "legit": {
+          "n": 94,
+          "Low": 75,
+          "Medium": 15,
+          "High": 4,
+          "Low_pct": 79.79,
+          "Medium_pct": 15.96,
+          "High_pct": 4.26
+        },
+        "phishing": {
+          "n": 98,
+          "Low": 4,
+          "Medium": 9,
+          "High": 85,
+          "Low_pct": 4.08,
+          "Medium_pct": 9.18,
+          "High_pct": 86.73
+        },
+        "phishing_m_or_h_pct": 95.91,
+        "phishing_high_pct": 86.73
+      },
+      "subdomains": {
+        "legit": {
+          "n": 767,
+          "Low": 580,
+          "Medium": 154,
+          "High": 33,
+          "Low_pct": 75.62,
+          "Medium_pct": 20.08,
+          "High_pct": 4.3
+        },
+        "phishing": {
+          "n": 804,
+          "Low": 59,
+          "Medium": 159,
+          "High": 586,
+          "Low_pct": 7.34,
+          "Medium_pct": 19.78,
+          "High_pct": 72.89
+        },
+        "phishing_m_or_h_pct": 92.67,
+        "phishing_high_pct": 72.89
+      },
+      "homepages": {
+        "legit": {
+          "n": 2015,
+          "Low": 1118,
+          "Medium": 747,
+          "High": 150,
+          "Low_pct": 55.48,
+          "Medium_pct": 37.07,
+          "High_pct": 7.44
+        },
+        "phishing": {
+          "n": 1980,
+          "Low": 249,
+          "Medium": 693,
+          "High": 1038,
+          "Low_pct": 12.58,
+          "Medium_pct": 35.0,
+          "High_pct": 52.42
+        },
+        "phishing_m_or_h_pct": 87.42,
+        "phishing_high_pct": 52.42
+      }
+    }
+  },
+  "b_per_group": {
+    "overall": {
+      "legit": {
+        "n": 4000,
+        "Low": 2826,
+        "Medium": 969,
+        "High": 205,
+        "Low_pct": 70.65,
+        "Medium_pct": 24.22,
+        "High_pct": 5.12
+      },
+      "phishing": {
+        "n": 4000,
+        "Low": 500,
+        "Medium": 837,
+        "High": 2663,
+        "Low_pct": 12.5,
+        "Medium_pct": 20.93,
+        "High_pct": 66.57
+      },
+      "phishing_m_or_h_pct": 87.5,
+      "phishing_high_pct": 66.57
+    },
+    "threshold_groups": {
+      "group_d_homepage": {
+        "legit": {
+          "n": 1244,
+          "Low": 824,
+          "Medium": 341,
+          "High": 79,
+          "Low_pct": 66.24,
+          "Medium_pct": 27.41,
+          "High_pct": 6.35
+        },
+        "phishing": {
+          "n": 1212,
+          "Low": 347,
+          "Medium": 340,
+          "High": 525,
+          "Low_pct": 28.63,
+          "Medium_pct": 28.05,
+          "High_pct": 43.32
+        },
+        "phishing_m_or_h_pct": 71.37,
+        "phishing_high_pct": 43.32
+      },
+      "group_d_path": {
+        "legit": {
+          "n": 1939,
+          "Low": 1409,
+          "Medium": 443,
+          "High": 87,
+          "Low_pct": 72.67,
+          "Medium_pct": 22.85,
+          "High_pct": 4.49
+        },
+        "phishing": {
+          "n": 1971,
+          "Low": 46,
+          "Medium": 274,
+          "High": 1651,
+          "Low_pct": 2.33,
+          "Medium_pct": 13.9,
+          "High_pct": 83.76
+        },
+        "phishing_m_or_h_pct": 97.66,
+        "phishing_high_pct": 83.76
+      },
+      "group_c": {
+        "legit": {
+          "n": 817,
+          "Low": 593,
+          "Medium": 185,
+          "High": 39,
+          "Low_pct": 72.58,
+          "Medium_pct": 22.64,
+          "High_pct": 4.77
+        },
+        "phishing": {
+          "n": 817,
+          "Low": 107,
+          "Medium": 223,
+          "High": 487,
+          "Low_pct": 13.1,
+          "Medium_pct": 27.29,
+          "High_pct": 59.61
+        },
+        "phishing_m_or_h_pct": 86.9,
+        "phishing_high_pct": 59.61
+      }
+    },
+    "slices": {
+      "public_hosting_group_c": {
+        "legit": {
+          "n": 817,
+          "Low": 593,
+          "Medium": 185,
+          "High": 39,
+          "Low_pct": 72.58,
+          "Medium_pct": 22.64,
+          "High_pct": 4.77
+        },
+        "phishing": {
+          "n": 817,
+          "Low": 107,
+          "Medium": 223,
+          "High": 487,
+          "Low_pct": 13.1,
+          "Medium_pct": 27.29,
+          "High_pct": 59.61
+        },
+        "phishing_m_or_h_pct": 86.9,
+        "phishing_high_pct": 59.61
+      },
+      "group_c_with_path": {
+        "legit": {
+          "n": 44,
+          "Low": 30,
+          "Medium": 9,
+          "High": 5,
+          "Low_pct": 68.18,
+          "Medium_pct": 20.45,
+          "High_pct": 11.36
+        },
+        "phishing": {
+          "n": 47,
+          "Low": 4,
+          "Medium": 3,
+          "High": 40,
+          "Low_pct": 8.51,
+          "Medium_pct": 6.38,
+          "High_pct": 85.11
+        },
+        "phishing_m_or_h_pct": 91.49,
+        "phishing_high_pct": 85.11
+      },
+      "group_d_with_path": {
+        "legit": {
+          "n": 1885,
+          "Low": 1370,
+          "Medium": 429,
+          "High": 86,
+          "Low_pct": 72.68,
+          "Medium_pct": 22.76,
+          "High_pct": 4.56
+        },
+        "phishing": {
+          "n": 1923,
+          "Low": 45,
+          "Medium": 264,
+          "High": 1614,
+          "Low_pct": 2.34,
+          "Medium_pct": 13.73,
+          "High_pct": 83.93
+        },
+        "phishing_m_or_h_pct": 97.66,
+        "phishing_high_pct": 83.93
+      },
+      "group_d_homepage": {
+        "legit": {
+          "n": 1244,
+          "Low": 824,
+          "Medium": 341,
+          "High": 79,
+          "Low_pct": 66.24,
+          "Medium_pct": 27.41,
+          "High_pct": 6.35
+        },
+        "phishing": {
+          "n": 1212,
+          "Low": 347,
+          "Medium": 340,
+          "High": 525,
+          "Low_pct": 28.63,
+          "Medium_pct": 28.05,
+          "High_pct": 43.32
+        },
+        "phishing_m_or_h_pct": 71.37,
+        "phishing_high_pct": 43.32
+      },
+      "id_tld_all": {
+        "legit": {
+          "n": 95,
+          "Low": 55,
+          "Medium": 34,
+          "High": 6,
+          "Low_pct": 57.89,
+          "Medium_pct": 35.79,
+          "High_pct": 6.32
+        },
+        "phishing": {
+          "n": 93,
+          "Low": 17,
+          "Medium": 18,
+          "High": 58,
+          "Low_pct": 18.28,
+          "Medium_pct": 19.35,
+          "High_pct": 62.37
+        },
+        "phishing_m_or_h_pct": 81.72,
+        "phishing_high_pct": 62.37
+      },
+      "id_tld_my_id": {
+        "legit": {
+          "n": 59,
+          "Low": 32,
+          "Medium": 23,
+          "High": 4,
+          "Low_pct": 54.24,
+          "Medium_pct": 38.98,
+          "High_pct": 6.78
+        },
+        "phishing": {
+          "n": 38,
+          "Low": 6,
+          "Medium": 11,
+          "High": 21,
+          "Low_pct": 15.79,
+          "Medium_pct": 28.95,
+          "High_pct": 55.26
+        },
+        "phishing_m_or_h_pct": 84.21,
+        "phishing_high_pct": 55.26
+      },
+      "id_tld_web_id": {
+        "legit": {
+          "n": 5,
+          "Low": 2,
+          "Medium": 3,
+          "High": 0,
+          "Low_pct": 40.0,
+          "Medium_pct": 60.0,
+          "High_pct": 0.0
+        },
+        "phishing": {
+          "n": 5,
+          "Low": 2,
+          "Medium": 1,
+          "High": 2,
+          "Low_pct": 40.0,
+          "Medium_pct": 20.0,
+          "High_pct": 40.0
+        },
+        "phishing_m_or_h_pct": 60.0,
+        "phishing_high_pct": 40.0
+      },
+      "id_tld_other": {
+        "legit": {
+          "n": 31,
+          "Low": 21,
+          "Medium": 8,
+          "High": 2,
+          "Low_pct": 67.74,
+          "Medium_pct": 25.81,
+          "High_pct": 6.45
+        },
+        "phishing": {
+          "n": 50,
+          "Low": 9,
+          "Medium": 6,
+          "High": 35,
+          "Low_pct": 18.0,
+          "Medium_pct": 12.0,
+          "High_pct": 70.0
+        },
+        "phishing_m_or_h_pct": 82.0,
+        "phishing_high_pct": 70.0
+      },
+      "login_pages": {
+        "legit": {
+          "n": 94,
+          "Low": 62,
+          "Medium": 29,
+          "High": 3,
+          "Low_pct": 65.96,
+          "Medium_pct": 30.85,
+          "High_pct": 3.19
+        },
+        "phishing": {
+          "n": 98,
+          "Low": 4,
+          "Medium": 6,
+          "High": 88,
+          "Low_pct": 4.08,
+          "Medium_pct": 6.12,
+          "High_pct": 89.8
+        },
+        "phishing_m_or_h_pct": 95.92,
+        "phishing_high_pct": 89.8
+      },
+      "subdomains": {
+        "legit": {
+          "n": 767,
+          "Low": 586,
+          "Medium": 149,
+          "High": 32,
+          "Low_pct": 76.4,
+          "Medium_pct": 19.43,
+          "High_pct": 4.17
+        },
+        "phishing": {
+          "n": 804,
+          "Low": 68,
+          "Medium": 147,
+          "High": 589,
+          "Low_pct": 8.46,
+          "Medium_pct": 18.28,
+          "High_pct": 73.26
+        },
+        "phishing_m_or_h_pct": 91.54,
+        "phishing_high_pct": 73.26
+      },
+      "homepages": {
+        "legit": {
+          "n": 2015,
+          "Low": 1385,
+          "Medium": 517,
+          "High": 113,
+          "Low_pct": 68.73,
+          "Medium_pct": 25.66,
+          "High_pct": 5.61
+        },
+        "phishing": {
+          "n": 1980,
+          "Low": 450,
+          "Medium": 560,
+          "High": 970,
+          "Low_pct": 22.73,
+          "Medium_pct": 28.28,
+          "High_pct": 48.99
+        },
+        "phishing_m_or_h_pct": 77.27,
+        "phishing_high_pct": 48.99
+      }
+    }
+  }
+}

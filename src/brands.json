@@ -1,0 +1,740 @@
+{
+  "_doc": [
+    "Brand list for the TahanKlik rule engine (src/rules.py): brand_in_subdomain, brand_in_domain, brand_in_path.",
+    "Each key is a brand keyword; its value lists the brand's OFFICIAL registered domains (eTLD+1).",
+    "A brand rule never fires when the URL's registered domain is one of that brand's official domains.",
+    "Matching is by whole token: host labels and paths are split on non-alphanumeric characters.",
+    "Keywords shorter than 6 letters must equal a token exactly ('pineapple' does not match 'apple', 'purchase' does not match 'chase').",
+    "Keywords of 6+ letters also match as a token PREFIX ('paypalsecure' matches 'paypal').",
+    "Keywords of 7+ letters also match as a token SUFFIX ('securepaypal' does not, 'mymicrosoft' does). The 7-letter",
+    "suffix limit exists because 'huaweicloud' matched 'icloud' in the train-set review (2026-11-19).",
+    "User-content hosts (amazonaws.com, blogspot.com, dropboxusercontent.com, googleusercontent.com) are deliberately NOT",
+    "listed as official: attackers can host pages there, so a brand name in their subdomain stays suspicious.",
+    "Train-set review (2026-11-19) added missing official domains: apple.com.cn, google.org, aboutamazon.com, aboutamazon.in.",
+    "Known limitation: the official lists are not exhaustive. A missing official domain can trigger a brand rule",
+    "(a false positive, never a crash). Fan/review sites (apple-history.com) and sites named after a brand",
+    "(google.blognewschannel.com) also trigger brand rules: documented false positives.",
+    "Edited by hand; never tuned on the test set."
+  ],
+  "ambiguous_brands": [
+    "bca",
+    "bri",
+    "bni",
+    "bsi",
+    "cimb",
+    "dana",
+    "ovo",
+    "jne",
+    "jnt",
+    "pos",
+    "mandiri",
+    "pajak",
+    "bpjs",
+    "brimo",
+    "livin",
+    "mybca",
+    "wondr",
+    "im3",
+    "xl",
+    "axis",
+    "tri",
+    "pln",
+    "ojk",
+    "etle",
+    "djp",
+    "tiki",
+    "spx",
+    "grab",
+    "tiket",
+    "btn",
+    "permata",
+    "ocbc",
+    "panin",
+    "bjb",
+    "jago",
+    "jenius",
+    "btpn",
+    "smbc",
+    "mega",
+    "blu",
+    "allo",
+    "neo",
+    "uob",
+    "kai",
+    "flip"
+  ],
+  "brand_lure_lang": {
+    "pos": "id"
+  },
+  "brand_bait_exclusions": {
+    "dana": [
+      "bantuan",
+      "bansos",
+      "security",
+      "secure"
+    ],
+    "mandiri": [
+      "bantuan",
+      "bansos",
+      "security",
+      "secure"
+    ],
+    "pos": [
+      "bantuan",
+      "bansos",
+      "resi",
+      "kurir"
+    ],
+    "pajak": [
+      "bantuan",
+      "bansos"
+    ],
+    "jne": [
+      "resi",
+      "kurir"
+    ],
+    "jnt": [
+      "resi",
+      "kurir"
+    ],
+    "sicepat": [
+      "resi",
+      "kurir"
+    ],
+    "anteraja": [
+      "resi",
+      "kurir"
+    ],
+    "tiki": [
+      "resi",
+      "kurir"
+    ],
+    "ninjaxpress": [
+      "resi",
+      "kurir"
+    ],
+    "lionparcel": [
+      "resi",
+      "kurir"
+    ],
+    "spx": [
+      "resi",
+      "kurir"
+    ],
+    "kemensos": [
+      "bantuan",
+      "bansos"
+    ]
+  },
+  "brand_extra_lures": {
+    "dana": [
+      "kaget"
+    ]
+  },
+  "brands": {
+    "paypal": [
+      "paypal.com",
+      "paypal.me",
+      "paypalobjects.com"
+    ],
+    "apple": [
+      "apple.com",
+      "icloud.com",
+      "me.com",
+      "apple.co",
+      "apple.com.cn"
+    ],
+    "icloud": [
+      "icloud.com",
+      "apple.com"
+    ],
+    "microsoft": [
+      "microsoft.com",
+      "microsoftonline.com",
+      "live.com",
+      "office.com",
+      "office365.com",
+      "outlook.com",
+      "windows.net",
+      "azure.com",
+      "bing.com",
+      "msn.com",
+      "skype.com",
+      "xbox.com",
+      "onedrive.com"
+    ],
+    "office365": [
+      "office365.com",
+      "office.com",
+      "microsoft.com",
+      "microsoftonline.com"
+    ],
+    "outlook": [
+      "outlook.com",
+      "live.com",
+      "office.com",
+      "office365.com",
+      "microsoft.com"
+    ],
+    "onedrive": [
+      "onedrive.com",
+      "live.com",
+      "microsoft.com"
+    ],
+    "google": [
+      "google.com",
+      "google.co.uk",
+      "google.de",
+      "google.fr",
+      "google.co.id",
+      "google.co.in",
+      "google.co.jp",
+      "google.com.br",
+      "google.ca",
+      "google.com.au",
+      "google.ae",
+      "google.at",
+      "google.be",
+      "google.ch",
+      "google.cn",
+      "google.co.il",
+      "google.co.kr",
+      "google.co.nz",
+      "google.co.th",
+      "google.co.za",
+      "google.com.ar",
+      "google.com.co",
+      "google.com.eg",
+      "google.com.hk",
+      "google.com.mx",
+      "google.com.my",
+      "google.com.ph",
+      "google.com.pk",
+      "google.com.sa",
+      "google.com.sg",
+      "google.com.tr",
+      "google.com.tw",
+      "google.com.ua",
+      "google.com.vn",
+      "google.cz",
+      "google.es",
+      "google.gg",
+      "google.ie",
+      "google.it",
+      "google.mn",
+      "google.ms",
+      "google.nl",
+      "google.pl",
+      "google.pt",
+      "google.ru",
+      "google.sc",
+      "google.se",
+      "google.tk",
+      "googleapis.com",
+      "googleapps.com",
+      "googlesyndication.com",
+      "googleadservices.com",
+      "googlevideo.com",
+      "gstatic.com",
+      "youtube.com",
+      "android.com",
+      "withgoogle.com",
+      "googleblog.com",
+      "google.org"
+    ],
+    "gmail": [
+      "gmail.com",
+      "google.com"
+    ],
+    "amazon": [
+      "amazon.com",
+      "amazon.co.uk",
+      "amazon.de",
+      "amazon.fr",
+      "amazon.it",
+      "amazon.es",
+      "amazon.nl",
+      "amazon.ca",
+      "amazon.com.au",
+      "amazon.com.br",
+      "amazon.co.jp",
+      "amazon.in",
+      "amazon.sg",
+      "primevideo.com",
+      "amazon.jobs",
+      "aboutamazon.com",
+      "aboutamazon.in"
+    ],
+    "netflix": [
+      "netflix.com",
+      "netflix.net",
+      "nflxext.com"
+    ],
+    "facebook": [
+      "facebook.com",
+      "fb.com",
+      "facebook.net",
+      "fbcdn.net",
+      "meta.com",
+      "messenger.com"
+    ],
+    "instagram": [
+      "instagram.com",
+      "cdninstagram.com"
+    ],
+    "whatsapp": [
+      "whatsapp.com",
+      "whatsapp.net",
+      "wa.me"
+    ],
+    "linkedin": [
+      "linkedin.com",
+      "licdn.com",
+      "lnkd.in"
+    ],
+    "dropbox": [
+      "dropbox.com",
+      "db.tt"
+    ],
+    "docusign": [
+      "docusign.com",
+      "docusign.net"
+    ],
+    "adobe": [
+      "adobe.com",
+      "adobelogin.com",
+      "adobe.io"
+    ],
+    "chase": [
+      "chase.com",
+      "jpmorganchase.com",
+      "jpmorgan.com"
+    ],
+    "wellsfargo": [
+      "wellsfargo.com",
+      "wf.com"
+    ],
+    "bankofamerica": [
+      "bankofamerica.com",
+      "bofa.com"
+    ],
+    "dhl": [
+      "dhl.com",
+      "dhl.de",
+      "dhl.co.uk",
+      "dpdhl.com"
+    ],
+    "fedex": [
+      "fedex.com"
+    ],
+    "usps": [
+      "usps.com",
+      "usps.gov"
+    ],
+    "ebay": [
+      "ebay.com",
+      "ebay.co.uk",
+      "ebay.de",
+      "ebay.fr",
+      "ebay.it",
+      "ebay.ca",
+      "ebay.com.au",
+      "ebay.at",
+      "ebay.be",
+      "ebay.ch",
+      "ebay.co.jp",
+      "ebay.com.hk",
+      "ebay.com.my",
+      "ebay.com.sg",
+      "ebay.es",
+      "ebay.ie",
+      "ebay.nl",
+      "ebay.pl",
+      "ebaydesc.com",
+      "ebaystatic.com",
+      "ebayimg.com"
+    ],
+    "steam": [
+      "steampowered.com",
+      "steamcommunity.com",
+      "steamstatic.com"
+    ],
+    "binance": [
+      "binance.com",
+      "binance.us"
+    ],
+    "coinbase": [
+      "coinbase.com"
+    ],
+    "metamask": [
+      "metamask.io"
+    ],
+    "bca": [
+      "bca.co.id",
+      "klikbca.com",
+      "bca.id"
+    ],
+    "klikbca": [
+      "klikbca.com",
+      "bca.co.id",
+      "bca.id"
+    ],
+    "bri": [
+      "bri.co.id",
+      "qlolabybri.com"
+    ],
+    "qlola": [
+      "qlolabybri.com",
+      "bri.co.id"
+    ],
+    "bni": [
+      "bni.co.id",
+      "bni.id"
+    ],
+    "mandiri": [
+      "bankmandiri.co.id",
+      "koprabymandiri.com"
+    ],
+    "bsi": [
+      "bankbsi.co.id"
+    ],
+    "cimbniaga": [
+      "cimbniaga.co.id",
+      "octoclicks.co.id",
+      "cimb.id"
+    ],
+    "cimb": [
+      "cimbniaga.co.id",
+      "octoclicks.co.id",
+      "cimb.id"
+    ],
+    "dana": [
+      "dana.id"
+    ],
+    "ovo": [
+      "ovo.id"
+    ],
+    "gopay": [
+      "gopay.co.id",
+      "gojek.com"
+    ],
+    "shopeepay": [
+      "shopeepay.co.id",
+      "shopee.co.id",
+      "shp.ee"
+    ],
+    "tokopedia": [
+      "tokopedia.com",
+      "tkp.me"
+    ],
+    "shopee": [
+      "shopee.co.id",
+      "shopeefood.co.id",
+      "shp.ee",
+      "shopeepay.co.id",
+      "shopee.ph",
+      "shopee.sg",
+      "shopee.com.my",
+      "shopee.co.th",
+      "shopee.vn",
+      "shopee.tw"
+    ],
+    "lazada": [
+      "lazada.co.id"
+    ],
+    "bukalapak": [
+      "bukalapak.com"
+    ],
+    "jne": [
+      "jne.co.id"
+    ],
+    "jnt": [
+      "jet.co.id",
+      "jntexpress.id"
+    ],
+    "jntexpress": [
+      "jet.co.id",
+      "jntexpress.id"
+    ],
+    "sicepat": [
+      "sicepat.com"
+    ],
+    "pos": [
+      "posindonesia.co.id"
+    ],
+    "posindonesia": [
+      "posindonesia.co.id"
+    ],
+    "pajak": [
+      "pajak.go.id"
+    ],
+    "bpjs": [
+      "bpjs-kesehatan.go.id",
+      "bpjsketenagakerjaan.go.id"
+    ],
+    "bpjskesehatan": [
+      "bpjs-kesehatan.go.id"
+    ],
+    "bpjsketenagakerjaan": [
+      "bpjsketenagakerjaan.go.id"
+    ],
+    "bpjamsostek": [
+      "bpjsketenagakerjaan.go.id"
+    ],
+    "brimo": [
+      "bri.co.id",
+      "qlolabybri.com"
+    ],
+    "livin": [
+      "bankmandiri.co.id",
+      "koprabymandiri.com"
+    ],
+    "mybca": [
+      "bca.co.id",
+      "klikbca.com",
+      "bca.id"
+    ],
+    "wondr": [
+      "bni.co.id",
+      "bni.id"
+    ],
+    "telkomsel": [
+      "telkomsel.com",
+      "telkomsel.co.id"
+    ],
+    "indosat": [
+      "ioh.co.id",
+      "im3.id",
+      "indosatooredoo.com"
+    ],
+    "im3": [
+      "im3.id",
+      "ioh.co.id",
+      "indosatooredoo.com"
+    ],
+    "xl": [
+      "xl.co.id",
+      "xlaxiata.co.id",
+      "xlsmart.co.id"
+    ],
+    "axis": [
+      "axis.co.id",
+      "xlsmart.co.id"
+    ],
+    "tri": [
+      "tri.co.id"
+    ],
+    "smartfren": [
+      "smartfren.com",
+      "xlsmart.co.id"
+    ],
+    "pertamina": [
+      "pertamina.com",
+      "mypertamina.id",
+      "pertamina-pdc.com",
+      "pertamina-ptc.com"
+    ],
+    "mypertamina": [
+      "mypertamina.id",
+      "pertamina.com"
+    ],
+    "pln": [
+      "pln.co.id"
+    ],
+    "pegadaian": [
+      "pegadaian.co.id"
+    ],
+    "ojk": [
+      "ojk.go.id"
+    ],
+    "kemensos": [
+      "kemensos.go.id"
+    ],
+    "polri": [
+      "polri.go.id",
+      "etle-pmj.id"
+    ],
+    "etle": [
+      "polri.go.id",
+      "etle-pmj.id"
+    ],
+    "coretax": [
+      "pajak.go.id"
+    ],
+    "djp": [
+      "pajak.go.id"
+    ],
+    "anteraja": [
+      "anteraja.id"
+    ],
+    "tiki": [
+      "tiki.id"
+    ],
+    "ninjaxpress": [
+      "ninjaxpress.co"
+    ],
+    "lionparcel": [
+      "lionparcel.com"
+    ],
+    "spx": [
+      "spx.co.id"
+    ],
+    "garena": [
+      "garena.co.id",
+      "garena.com",
+      "kiosgamer.co.id"
+    ],
+    "freefire": [
+      "garena.com",
+      "garena.co.id",
+      "kiosgamer.co.id"
+    ],
+    "mobilelegends": [
+      "mobilelegends.com",
+      "moonton.com"
+    ],
+    "codashop": [
+      "codashop.com"
+    ],
+    "tiktok": [
+      "tiktok.com",
+      "tiktokv.com",
+      "tiktoklinksafety.com"
+    ],
+    "telegram": [
+      "telegram.org",
+      "t.me",
+      "telegram.me"
+    ],
+    "gojek": [
+      "gojek.com",
+      "gojek.co.id",
+      "gopay.co.id"
+    ],
+    "grab": [
+      "grab.com"
+    ],
+    "traveloka": [
+      "traveloka.com"
+    ],
+    "tiket": [
+      "tiket.com",
+      "bliblitiket.com"
+    ],
+    "blibli": [
+      "blibli.com",
+      "bliblitiket.com"
+    ],
+    "btn": [
+      "btn.co.id"
+    ],
+    "permata": [
+      "permatabank.com"
+    ],
+    "danamon": [
+      "danamon.co.id"
+    ],
+    "ocbc": [
+      "ocbc.id",
+      "ocbcnisp.com"
+    ],
+    "maybank": [
+      "maybank.co.id",
+      "maybank2u.co.id",
+      "maybank.com"
+    ],
+    "panin": [
+      "panin.co.id"
+    ],
+    "bjb": [
+      "bankbjb.co.id"
+    ],
+    "jago": [
+      "jago.com"
+    ],
+    "bankjago": [
+      "jago.com"
+    ],
+    "seabank": [
+      "seabank.co.id"
+    ],
+    "jenius": [
+      "jenius.com"
+    ],
+    "btpn": [
+      "btpn.com",
+      "smbci.com"
+    ],
+    "smbc": [
+      "smbci.com",
+      "btpn.com"
+    ],
+    "smbci": [
+      "smbci.com",
+      "btpn.com"
+    ],
+    "muamalat": [
+      "bankmuamalat.co.id"
+    ],
+    "mega": [
+      "bankmega.com"
+    ],
+    "bankmega": [
+      "bankmega.com"
+    ],
+    "blu": [
+      "blubybcadigital.id",
+      "bcadigital.co.id"
+    ],
+    "allo": [
+      "allobank.com"
+    ],
+    "allobank": [
+      "allobank.com"
+    ],
+    "neo": [
+      "bankneocommerce.co.id",
+      "bankneo.co.id",
+      "neobank.id"
+    ],
+    "bankneo": [
+      "bankneocommerce.co.id",
+      "bankneo.co.id",
+      "neobank.id"
+    ],
+    "superbank": [
+      "superbank.id"
+    ],
+    "uob": [
+      "uob.co.id"
+    ],
+    "linkaja": [
+      "linkaja.id"
+    ],
+    "kai": [
+      "kai.id"
+    ],
+    "jasaraharja": [
+      "jasaraharja.co.id"
+    ],
+    "indihome": [
+      "telkomsel.com",
+      "telkomsel.co.id"
+    ],
+    "myrepublic": [
+      "myrepublic.co.id",
+      "myrepublic.net.id"
+    ],
+    "akulaku": [
+      "akulaku.com",
+      "akulakufinance.co.id"
+    ],
+    "kredivo": [
+      "kredivo.com",
+      "kredivo.id"
+    ],
+    "flip": [
+      "flip.id"
+    ]
+  }
+}

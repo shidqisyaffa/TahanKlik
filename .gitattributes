@@ -1,0 +1,5 @@
+* text=auto
+*.joblib binary
+*.png binary
+# File ini dicocokkan dengan hash di file kunci, jadi isinya tidak boleh diubah Git.
+src/hybrid_config_v3.json -text

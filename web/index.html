@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light">
+  <meta name="description" content="Periksa link mencurigakan dari WhatsApp atau SMS tanpa membukanya.">
+  <title>TahanKlik — Cek Link Mencurigakan</title>
+  <link rel="icon" type="image/svg+xml" href="/icon.svg">
+  <link rel="stylesheet" href="/styles.css">
+</head>
+<body>
+  <main class="container">
+    <header class="brand">
+      <img class="brand-icon" src="/icon.svg" alt="" width="32" height="32">
+      <span class="brand-name">TahanKlik</span>
+    </header>
+
+    <h1 class="headline">Dapat link mencurigakan?</h1>
+    <p class="subtitle">Tahan dulu, jangan diklik. Tempel pesannya di sini.</p>
+
+    <noscript>
+      <section class="card card-unknown" role="alert">
+        <p class="noscript-text">JavaScript di browser Anda sedang mati. Nyalakan JavaScript agar TahanKlik bisa mengambil link dari pesan dan memeriksanya tanpa mengirim isi pesan Anda.</p>
+      </section>
+    </noscript>
+
+    <form id="check-form" class="checker" novalidate>
+      <label class="field-label" for="message-input">Pesan atau link</label>
+      <textarea
+        id="message-input"
+        rows="4"
+        spellcheck="false"
+        autocomplete="off"
+        aria-describedby="input-error"
+        placeholder="Tempel pesan WhatsApp, SMS, atau alamat link di sini…"
+      ></textarea>
+      <p id="input-error" class="input-error" role="alert" hidden></p>
+
+      <div class="examples" role="group" aria-label="Contoh pesan">
+        <button type="button" class="btn-chip" data-example="https://undangan-pernikahan.example/undangan.apk">Undangan</button>
+        <button type="button" class="btn-chip" data-example="https://bit.ly/contoh">Link pendek</button>
+        <button type="button" class="btn-chip" data-example="https://www.tokopedia.com">Tokopedia</button>
+      </div>
+
+      <button id="submit-btn" type="submit" class="btn-primary">Periksa link</button>
+
+      <p class="privacy-note">Hanya link yang dikirim, bukan isi pesan Anda. Link tidak kami buka dan tidak kami simpan.</p>
+    </form>
+
+    <section id="result-area" class="result-area" aria-live="polite" hidden></section>
+  </main>
+
+  <script type="module" src="/app.js"></script>
+</body>
+</html>

@@ -1,0 +1,42 @@
+{
+  "version": "hybrid-v3-selected",
+  "model_version": "logreg_ngram_tld-v3",
+  "model_path": "models/tahanklik_v3.joblib",
+  "model_sha256": "bd5db644b5914b2e25ba03b8201bddf1ff85bb3a8c98f09c179a1980255cab83",
+  "selected_at_utc": "2026-12-29T10:34:00Z",
+  "use_subdomain_cap": false,
+  "cut_points": {
+    "low": 0.35316,
+    "high": 0.66483
+  },
+  "cut_points_by_group": {
+    "group_d_homepage": {
+      "low": 0.45565,
+      "high": 0.70611
+    },
+    "group_d_path": {
+      "low": 0.35316,
+      "high": 0.66483
+    },
+    "group_c": {
+      "low": 0.40614,
+      "high": 0.68081
+    }
+  },
+  "method": {
+    "group_d_homepage": "From b_per_group: 70th / 95th percentile of train OOF legitimate group_d_homepage scores.",
+    "group_d_path": "From a_global: 70th / 95th percentile of ALL train OOF legitimate scores.",
+    "group_c": "From b_per_group: 70th / 95th percentile of train OOF legitimate group_c scores.",
+    "post_hoc_selection_disclosure": "Combined per-group thresholds were chosen AFTER observing the v3 test split results. Unbiased final metrics must come from a separate, newly constructed final evaluation list."
+  },
+  "v3_test_reference_model_only": {
+    "legit_pct": {
+      "Low": 77.25,
+      "Medium": 18.22,
+      "High": 4.52
+    },
+    "phishing_m_or_h_pct": 85.8,
+    "phishing_high_pct": 64.82,
+    "phishing_low_pct": 14.2
+  }
+}
